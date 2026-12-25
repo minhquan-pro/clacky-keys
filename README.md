@@ -19,7 +19,7 @@ Mở [trang web](https://minhquan-pro.github.io/clacky-keys/) trên máy tính r
 
 ## Có gì trong này
 
-[Bàn phím 3D](#bàn-phím-lún-theo-tay-bạn) · [Khung cảnh](#đổi-bàn-phím-và-khung-cảnh) · [18 tiếng](#chọn-trong-18-tiếng) · [Tiện ích](#mang-tiếng-phím-sang-trang-khác)
+[Bàn phím 3D](#bàn-phím-lún-theo-tay-bạn) · [Khung cảnh](#đổi-bàn-phím-và-khung-cảnh) · [30 tiếng](#chọn-trong-30-tiếng) · [Tiện ích](#mang-tiếng-phím-sang-trang-khác)
 
 ### Bàn phím lún theo tay bạn
 
@@ -34,25 +34,26 @@ Ba bàn phím: 75% xanh rêu, 65% xám than và TKL be cổ điển. Năm khung 
   <img src="./images/beige.jpg" alt="Bàn phím TKL màu be trong văn phòng xưa" width="410">
 </p>
 
-### Chọn trong 18 tiếng
+### Chọn trong 30 tiếng
 
 | Nhóm | Nghe thế nào | Có những tiếng |
 |---|---|---|
-| Êm dịu | Tiếng khẽ và mềm, hợp gõ lâu | Silent Pink, Rubber Dome, ThinkPad X220, Dell PS/2 |
-| Trơn | Đi thẳng một mạch, tiếng gọn | MX Red, Leobog Reaper, NuPhy Raspberry, Gateron Black, Gateron Yellow, Razer Yellow |
-| Có khấc | Hơi nấc nhẹ giữa chừng | Everglide Oreo, Crystal Purple, Topre Purple, MX Brown, Alps Orange |
-| Lách cách | Kêu tách rõ mỗi phím | MX Blue ABS, MX Blue PBT, Box Jade |
+| Trơn | Đi thẳng một mạch, tiếng gọn | MX Red, Leobog Reaper, NuPhy Raspberry, Gateron Black, Razer Yellow, NovelKeys Cream, Gateron Black Ink, Turquoise Tealios, MX Black, Honey, Almond, Macaron |
+| Êm dịu | Tiếng khẽ và mềm, hợp gõ lâu | Silent Pink, ThinkPad X220, Cloud, Butter, Mochi |
+| Có khấc | Hơi nấc nhẹ giữa chừng | Topre Purple, Crystal Purple, Alps Orange, Holy Panda, MX Brown |
+| Lách cách | Kêu tách rõ mỗi phím | MX Blue ABS, Box Jade, Buckling Spring, Box Navy |
+| Vui tai | Không phải phím cơ: giọt nước, bong bóng, tiếng đàn | Bubble, Raindrop, Marimba, Kalimba |
 
-Cả 18 tiếng đều thu từ bàn phím thật: bảy tiếng của [Mechvibes](https://mechvibes.com), bốn tiếng của [Josh Comeau](https://buttons.joshwcomeau.com) và bảy tiếng do người dùng [Freesound](https://freesound.org) tặng. Mỗi hàng phím có tới bốn bản thu đổi qua lại, nên gõ nhanh cũng không nghe lặp. Trên trang web còn chỉnh được độ vang, từ khô tới phòng lớn.
+20 tiếng thu từ bàn phím thật: tám tiếng của [kbsim](https://github.com/tplai/kbsim), bốn tiếng của [Mechvibes](https://mechvibes.com), ba tiếng của [Josh Comeau](https://buttons.joshwcomeau.com) và năm tiếng do người dùng [Freesound](https://freesound.org) tặng. Sáu tiếng pha từ các bản thu của kbsim, bốn tiếng vui tai tạo bằng code. Với Marimba và Kalimba, gõ gì cũng thành một câu nhạc nhỏ. Trên trang web còn chỉnh được độ vang, từ khô tới phòng lớn.
 
 ### Mang tiếng phím sang trang khác
 
-Trang web chỉ kêu khi bạn đang mở nó. Tiện ích Chrome kêu ở mọi trang bạn gõ, và tắt riêng được từng trang. Thanh âm lượng đổi màu để bạn biết mức nào vừa tai. Có bản sáng và bản tối, ban đầu tự theo máy. Bảng có tiếng Việt và tiếng Anh, theo ngôn ngữ của trình duyệt.
+Trang web chỉ kêu khi bạn đang mở nó. Tiện ích Chrome kêu ở mọi trang bạn gõ, và tắt riêng được từng trang. Mỗi nhóm tiếng là một con vật: mèo, thỏ, gấu, gà, ong. Thả tim để giữ tiếng bạn thích ở ngoài. Kéo âm lượng tới đâu, bảng nói rõ mức đó tới đấy, và nhắc khi quá to. Có bản sáng và bản tối, ban đầu tự theo máy. Bảng có tiếng Việt và tiếng Anh, theo ngôn ngữ của trình duyệt.
 
-Thích thì bật thêm **Hiện tốc độ gõ**: lúc bạn gõ, một bạn phím hiện ở góc trang cùng số từ mỗi phút, ngừng tay thì tự ẩn. Mặc định tắt.
+Thích thì bật thêm **Tốc độ gõ**: lúc bạn gõ, một bạn phím hiện ở góc trang cùng số từ mỗi phút, ngừng tay thì tự ẩn. Mặc định tắt.
 
 <p align="center">
-  <img src="./images/extension.png" alt="Bảng của tiện ích, bản sáng và bản tối: công tắc, danh sách tiếng và thanh âm lượng" width="640">
+  <img src="./images/extension.png" alt="Bảng của tiện ích, bản sáng và bản tối: con vật của tiếng đang dùng, hàng yêu thích và thanh âm lượng" width="640">
 </p>
 
 ## Cài tiện ích Chrome
@@ -72,11 +73,12 @@ Chrome sẽ báo tiện ích "đọc và thay đổi dữ liệu trên mọi tra
 
 ## Nguồn và giấy phép
 
-- Tiếng MX Red, MX Brown, MX Blue, Everglide Oreo, Crystal Purple và Topre Purple: Keyboard sounds from [Mechvibes](https://mechvibes.com), © Hai Nguyen, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Đã chọn bớt phím, tách tiếng nhấn và thả, cắt khoảng lặng, cân độ to.
-- Tiếng Leobog Reaper, NuPhy Raspberry, Silent Pink và Rubber Dome: [button-sounds](https://buttons.joshwcomeau.com), MIT © Josh Comeau, đã cắt khoảng lặng và cân độ to.
-- Tiếng ThinkPad X220, Dell PS/2, Gateron Black, Gateron Yellow, Razer Yellow, Alps Orange và Box Jade: bản thu CC0 trên Freesound của [FlashTrauma](https://freesound.org/s/401801/), [SoundsofTheMachine](https://freesound.org/s/787667/), [el_boss](https://freesound.org/s/643559/) (Gateron Black, [Box Jade](https://freesound.org/s/643558/)), [zrrion](https://freesound.org/s/665075/), [loganzsound](https://freesound.org/s/878280/), [robni7](https://freesound.org/s/680714/).
+- Tiếng MX Red, MX Blue ABS, Crystal Purple và Topre Purple: Keyboard sounds from [Mechvibes](https://mechvibes.com), © Hai Nguyen, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Đã chọn bớt phím, tách tiếng nhấn và thả, cắt khoảng lặng, cân độ to.
+- Tiếng Leobog Reaper, NuPhy Raspberry và Silent Pink: [button-sounds](https://buttons.joshwcomeau.com), MIT © Josh Comeau, đã cắt khoảng lặng và cân độ to.
+- Tiếng ThinkPad X220, Gateron Black, Razer Yellow, Alps Orange và Box Jade: bản thu CC0 trên Freesound của [FlashTrauma](https://freesound.org/s/401801/), [el_boss](https://freesound.org/s/643559/) (Gateron Black, [Box Jade](https://freesound.org/s/643558/)), [loganzsound](https://freesound.org/s/878280/), [robni7](https://freesound.org/s/680714/).
+- Tiếng NovelKeys Cream, Gateron Black Ink, Turquoise Tealios, MX Black, Holy Panda, MX Brown, Buckling Spring và Box Navy: [kbsim](https://github.com/tplai/kbsim), MIT © Thomas Lai, đã cắt khoảng lặng và cân độ to. Cloud, Butter, Mochi, Honey, Almond và Macaron pha từ các bản thu của kbsim.
 - Hình dáng keycap theo số đo của [KeyV2](https://github.com/rsheldiii/KeyV2). Hình 3D vẽ bằng [Three.js](https://threejs.org), MIT.
-- Phông chữ National Park, giấy phép OFL 1.1.
+- Phông chữ: [Be Vietnam Pro](https://github.com/bettergui/BeVietnamPro) trong tiện ích, National Park trên trang web, đều theo giấy phép OFL 1.1.
 
 Dự án không liên kết với hãng bàn phím hay switch nào.
 

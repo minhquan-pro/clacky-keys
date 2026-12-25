@@ -1,12 +1,12 @@
 Key sounds in Clacky Keys
 
-1. MX Red, MX Brown, MX Blue ABS, MX Blue PBT, Everglide Oreo, Crystal Purple, Topre Purple
+1. MX Red, MX Blue ABS, Crystal Purple, Topre Purple
    Keyboard sounds from Mechvibes (https://mechvibes.com)
    Copyright (c) Hai Nguyen. Source: https://github.com/hainguyents13/mechvibes, folder soundpacks/keyboard
    Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
    Changes made: some keys picked from each pack, press and release split apart, mixed to mono, silence trimmed, loudness leveled.
 
-2. Leobog Reaper, NuPhy Raspberry, Silent Pink, Rubber Dome
+2. Leobog Reaper, NuPhy Raspberry, Silent Pink
    Recordings by Josh Comeau, from button-sounds (https://buttons.joshwcomeau.com)
    Changes made: mixed to mono, silence trimmed, loudness leveled.
 
@@ -23,10 +23,27 @@ SOFTWARE.
 
 3. Recordings released into the public domain (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/) on Freesound
    ThinkPad X220: FlashTrauma, https://freesound.org/s/401801/
-   Dell PS/2: SoundsofTheMachine, https://freesound.org/s/787667/
    Gateron Black: el_boss, https://freesound.org/s/643559/
-   Gateron Yellow: zrrion, https://freesound.org/s/665075/
    Razer Yellow: loganzsound, https://freesound.org/s/878280/
    Alps Orange: robni7, https://freesound.org/s/680714/
    Box Jade: el_boss, https://freesound.org/s/643558/
    Changes made: single key presses cut out, mixed to mono, low rumble filtered, loudness leveled.
+
+4. NovelKeys Cream, Gateron Black Ink, Turquoise Tealios, MX Black, Holy Panda, MX Brown, Buckling Spring, Box Navy
+   Recordings by Thomas Lai, from kbsim (https://github.com/tplai/kbsim)
+   Changes made: silence trimmed, loudness leveled.
+   Cloud, Butter, Mochi, Honey, Almond, Macaron
+   Blended from kbsim recordings, with changes in pitch and tone.
+
+MIT License
+
+Copyright (c) Thomas Lai
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+5. Bubble, Raindrop, Marimba, Kalimba
+   Made in code for Clacky Keys, not recorded.

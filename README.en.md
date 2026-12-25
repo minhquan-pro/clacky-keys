@@ -19,7 +19,7 @@ Open [the page](https://minhquan-pro.github.io/clacky-keys/) on a computer and p
 
 ## What you get
 
-[3D keyboard](#keys-that-sink-with-yours) · [Scenes](#switch-keyboards-and-scenes) · [18 sounds](#pick-from-18-sounds) · [Extension](#take-the-sound-to-other-sites)
+[3D keyboard](#keys-that-sink-with-yours) · [Scenes](#switch-keyboards-and-scenes) · [30 sounds](#pick-from-30-sounds) · [Extension](#take-the-sound-to-other-sites)
 
 ### Keys that sink with yours
 
@@ -34,25 +34,26 @@ Three keyboards: a moss green 75%, a charcoal 65% and a classic beige TKL. Five 
   <img src="./images/beige.jpg" alt="A beige TKL keyboard in an old office" width="410">
 </p>
 
-### Pick from 18 sounds
+### Pick from 30 sounds
 
 | Group | How it sounds | Sounds |
 |---|---|---|
-| Soft | Quiet and soft, easy for long typing | Silent Pink, Rubber Dome, ThinkPad X220, Dell PS/2 |
-| Linear | Smooth all the way down | MX Red, Leobog Reaper, NuPhy Raspberry, Gateron Black, Gateron Yellow, Razer Yellow |
-| Tactile | A small bump on the way | Everglide Oreo, Crystal Purple, Topre Purple, MX Brown, Alps Orange |
-| Clicky | A crisp click on every key | MX Blue ABS, MX Blue PBT, Box Jade |
+| Linear | Smooth all the way down | MX Red, Leobog Reaper, NuPhy Raspberry, Gateron Black, Razer Yellow, NovelKeys Cream, Gateron Black Ink, Turquoise Tealios, MX Black, Honey, Almond, Macaron |
+| Soft | Quiet and soft, easy for long typing | Silent Pink, ThinkPad X220, Cloud, Butter, Mochi |
+| Tactile | A small bump on the way | Topre Purple, Crystal Purple, Alps Orange, Holy Panda, MX Brown |
+| Clicky | A crisp click on every key | MX Blue ABS, Box Jade, Buckling Spring, Box Navy |
+| Fun | Not a keyboard at all: drops, bubbles, music | Bubble, Raindrop, Marimba, Kalimba |
 
-All 18 are recordings of real keyboards: seven from [Mechvibes](https://mechvibes.com), four by [Josh Comeau](https://buttons.joshwcomeau.com) and seven given away by [Freesound](https://freesound.org) members. Each row of keys has up to four recordings that take turns, so fast typing never sounds looped. On the page you can also set the echo, from none to a large room.
+20 are recordings of real keyboards: eight from [kbsim](https://github.com/tplai/kbsim), four from [Mechvibes](https://mechvibes.com), three by [Josh Comeau](https://buttons.joshwcomeau.com) and five given away by [Freesound](https://freesound.org) members. Another six are blended from the kbsim recordings, and the four fun ones are made in code. With Marimba and Kalimba, anything you type turns into a little tune. On the page you can also set the echo, from none to a large room.
 
 ### Take the sound to other sites
 
-The page only makes sound while you have it open. The Chrome extension works on every site you type in, and you can mute single sites. The volume slider changes color to show which levels are comfortable. It comes in light and dark and follows your system at first. Its panel is in English or Vietnamese, following your browser.
+The page only makes sound while you have it open. The Chrome extension works on every site you type in, and you can mute single sites. Each sound group is an animal: cat, bunny, bear, chick or bee. Tap the heart to keep the sounds you like close by. The volume slider tells you how loud each level is and warns you when it’s too much. It comes in light and dark and follows your system at first. Its panel is in English or Vietnamese, following your browser.
 
-If you like, turn on **Show typing speed**: while you type, a little keycap appears in the corner of the page with your words per minute, and leaves when you stop. It’s off by default.
+If you like, turn on **Speed**: while you type, a little keycap appears in the corner of the page with your words per minute, and leaves when you stop. It’s off by default.
 
 <p align="center">
-  <img src="./images/extension.en.png" alt="The extension panel in light and dark: switches, a list of sounds and a volume slider" width="640">
+  <img src="./images/extension.en.png" alt="The extension panel in light and dark: the animal for the current sound, favorites and a volume slider" width="640">
 </p>
 
 ## Install the Chrome extension
@@ -72,11 +73,12 @@ Chrome warns that the extension can "read and change all your data on all websit
 
 ## Credits and licenses
 
-- MX Red, MX Brown, MX Blue, Everglide Oreo, Crystal Purple and Topre Purple: Keyboard sounds from [Mechvibes](https://mechvibes.com), © Hai Nguyen, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Some keys picked, press and release split, trimmed and leveled.
-- Leobog Reaper, NuPhy Raspberry, Silent Pink and Rubber Dome: [button-sounds](https://buttons.joshwcomeau.com), MIT © Josh Comeau, trimmed and leveled.
-- ThinkPad X220, Dell PS/2, Gateron Black, Gateron Yellow, Razer Yellow, Alps Orange and Box Jade: CC0 recordings on Freesound by [FlashTrauma](https://freesound.org/s/401801/), [SoundsofTheMachine](https://freesound.org/s/787667/), [el_boss](https://freesound.org/s/643559/) (Gateron Black, [Box Jade](https://freesound.org/s/643558/)), [zrrion](https://freesound.org/s/665075/), [loganzsound](https://freesound.org/s/878280/), [robni7](https://freesound.org/s/680714/).
+- MX Red, MX Blue ABS, Crystal Purple and Topre Purple: Keyboard sounds from [Mechvibes](https://mechvibes.com), © Hai Nguyen, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Some keys picked, press and release split, trimmed and leveled.
+- Leobog Reaper, NuPhy Raspberry and Silent Pink: [button-sounds](https://buttons.joshwcomeau.com), MIT © Josh Comeau, trimmed and leveled.
+- ThinkPad X220, Gateron Black, Razer Yellow, Alps Orange and Box Jade: CC0 recordings on Freesound by [FlashTrauma](https://freesound.org/s/401801/), [el_boss](https://freesound.org/s/643559/) (Gateron Black, [Box Jade](https://freesound.org/s/643558/)), [loganzsound](https://freesound.org/s/878280/), [robni7](https://freesound.org/s/680714/).
+- NovelKeys Cream, Gateron Black Ink, Turquoise Tealios, MX Black, Holy Panda, MX Brown, Buckling Spring and Box Navy: [kbsim](https://github.com/tplai/kbsim), MIT © Thomas Lai, trimmed and leveled. Cloud, Butter, Mochi, Honey, Almond and Macaron are blended from kbsim recordings.
 - Keycap shapes follow the measurements in [KeyV2](https://github.com/rsheldiii/KeyV2). 3D by [Three.js](https://threejs.org), MIT.
-- National Park typeface, OFL 1.1.
+- Typefaces: [Be Vietnam Pro](https://github.com/bettergui/BeVietnamPro) in the extension, National Park on the web page, both OFL 1.1.
 
 Not affiliated with any keyboard or switch maker.
 
