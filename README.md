@@ -47,7 +47,7 @@ Ba bàn phím: 75% xanh rêu, 65% xám than và TKL be cổ điển. Năm khung 
 
 ### Mang tiếng phím sang trang khác
 
-Trang web chỉ kêu khi bạn đang mở nó. Tiện ích Chrome kêu ở mọi trang bạn gõ, và tắt riêng được từng trang. Thanh âm lượng đổi màu để bạn biết mức nào vừa tai. Có bản sáng và bản tối, ban đầu tự theo máy.
+Trang web chỉ kêu khi bạn đang mở nó. Tiện ích Chrome kêu ở mọi trang bạn gõ, và tắt riêng được từng trang. Thanh âm lượng đổi màu để bạn biết mức nào vừa tai. Có bản sáng và bản tối, ban đầu tự theo máy. Bảng có tiếng Việt và tiếng Anh, theo ngôn ngữ của trình duyệt.
 
 <p align="center">
   <img src="./images/extension.png" alt="Bảng của tiện ích, bản sáng và bản tối: công tắc, danh sách tiếng và thanh âm lượng" width="640">

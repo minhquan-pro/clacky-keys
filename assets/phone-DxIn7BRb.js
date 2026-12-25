@@ -1,0 +1,1 @@
+import{n,r,t}from"./text-Dl_Dx2tA.js";var e=r(navigator.languages),i=document.getElementById(`copy`);n(e),document.getElementById(`load`).classList.add(`done`),i.addEventListener(`click`,async()=>{try{await navigator.clipboard.writeText(location.href),i.textContent=t[e].copied}catch{i.textContent=location.href}});

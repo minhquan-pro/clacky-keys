@@ -47,10 +47,10 @@ Three keyboards: a moss green 75%, a charcoal 65% and a classic beige TKL. Five 
 
 ### Take the sound to other sites
 
-The page only makes sound while you have it open. The Chrome extension works on every site you type in, and you can mute single sites. The volume slider changes color to show which levels are comfortable. It comes in light and dark and follows your system at first. Its panel is in Vietnamese for now.
+The page only makes sound while you have it open. The Chrome extension works on every site you type in, and you can mute single sites. The volume slider changes color to show which levels are comfortable. It comes in light and dark and follows your system at first. Its panel is in English or Vietnamese, following your browser.
 
 <p align="center">
-  <img src="./images/extension.png" alt="The extension panel in light and dark: switches, a list of sounds and a volume slider" width="640">
+  <img src="./images/extension.en.png" alt="The extension panel in light and dark: switches, a list of sounds and a volume slider" width="640">
 </p>
 
 ## Install the Chrome extension
