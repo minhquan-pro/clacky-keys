@@ -6,8 +6,8 @@
 <title>Clacky Keys: gõ phím nghe tiếng bàn phím cơ</title>
 <meta name="description" content="Gõ trên bàn phím của bạn, nghe ra tiếng phím cơ. Bàn phím 3D lún theo từng phím.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='4 2 56 60'%3E%3Crect x='7' y='12' width='50' height='48' rx='13' fill='%23dba21f'/%3E%3Crect x='7' y='5' width='50' height='46' rx='13' fill='%23ffcf4a'/%3E%3Crect x='13' y='8' width='38' height='35' rx='10' fill='%23ffdc78'/%3E%3Ccircle cx='24' cy='24' r='3.6' fill='%232f3a26'/%3E%3Ccircle cx='40' cy='24' r='3.6' fill='%232f3a26'/%3E%3Cpath d='M25 31q7 7 14 0' fill='none' stroke='%232f3a26' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-BhsB2wIZ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-C9VzUGZR.css">
+  <script type="module" crossorigin src="./assets/index-BJn0zzqK.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CVOUr3Pw.css">
 </head>
 <body>
 <main id="stage">
@@ -15,6 +15,7 @@
   <img id="photo" alt="" width="780" height="1040" loading="lazy" src="./keyboard.jpg">
   <header><b translate="no">Clacky Keys</b><nav><button id="extension" class="over" popovertarget="install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4.500a2 2 0 0 1 4 0V6h4v4h1.500a2 2 0 0 1 0 4H18v5H6v-5h1.500a2 2 0 0 0 0-4H6V6h4z"/></svg><span data-t="install"></span></button><button id="language" class="over"></button></nav></header>
   <h1 id="hello" data-t="hello">Gõ phím bất kỳ, nghe ra tiếng phím cơ</h1>
+  <div id="late" role="status"><p id="lateNote" hidden><span data-t="late"></span><button id="lateOk" data-t="lateOk"></button></p></div>
   <button id="previous" class="arrow over" data-label="previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
   <button id="next" class="arrow over" data-label="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
   <div id="plate">
@@ -35,7 +36,7 @@
   <p id="status" role="status"></p>
 </section>
 <section id="phone"><p data-t="phone"></p><button id="copy" data-t="copy"></button></section>
-<div id="sounds" popover role="radiogroup" data-label="sound"></div>
+<div id="sounds" popover><div id="soundList" role="radiogroup" data-label="sound"></div></div>
 <div id="scenes" popover role="radiogroup" data-label="scene"></div>
 <div id="install" popover role="dialog" aria-labelledby="installTitle">
   <button id="close" popovertarget="install" popovertargetaction="hide" data-label="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
@@ -52,8 +53,9 @@
       <li data-t="stepLoad"></li>
     </ol>
     <p class="small" data-t="installNote"></p>
+    <p class="small"><a href="./privacy.html" data-t="about"></a></p>
   </div>
-  <img id="panelPicture" src="./extension.jpg" data-alt="installPicture" alt="" width="760" height="1194" loading="lazy">
+  <img id="panelPicture" src="./extension.jpg" data-alt="installPicture" alt="" width="760" height="968" loading="lazy">
 </div>
 </body>
 </html>

@@ -19,7 +19,7 @@ Open [the page](https://minhquan-pro.github.io/clacky-keys/) on a computer and p
 
 ## What you get
 
-[3D keyboard](#keys-that-sink-with-yours) · [Scenes](#switch-keyboards-and-scenes) · [27 sounds](#pick-from-27-sounds) · [Extension](#take-the-sound-to-other-sites)
+[3D keyboard](#keys-that-sink-with-yours) · [Scenes](#switch-keyboards-and-scenes) · [18 sounds](#pick-from-18-sounds) · [Extension](#take-the-sound-to-other-sites)
 
 ### Keys that sink with yours
 
@@ -34,20 +34,22 @@ Three keyboards: a moss green 75%, a charcoal 65% and a classic beige TKL. Five 
   <img src="./images/beige.jpg" alt="A beige TKL keyboard in an old office" width="410">
 </p>
 
-### Pick from 27 sounds
+### Pick from 18 sounds
 
 | Group | How it sounds | Sounds |
 |---|---|---|
-| Soft | The harsh edge taken off | Cloud, Butter, Mochi, Drizzle |
-| Linear | Smooth all the way down | NovelKeys Cream, Gateron Black Ink, Gateron Red Ink, Alpaca, Turquoise Tealios, MX Black, Velvet, Honey, Marble, Coral |
-| Tactile | A small bump on the way | Holy Panda, Topre, MX Brown, Walnut, Pebble, Cocoa |
-| Clicky | A crisp click on every key | Buckling Spring, MX Blue, Blue Alps, Box Navy, Bamboo, Retro, Sparkle |
+| Soft | Quiet and soft, easy for long typing | Silent Pink, Rubber Dome, ThinkPad X220, Dell PS/2 |
+| Linear | Smooth all the way down | MX Red, Leobog Reaper, NuPhy Raspberry, Gateron Black, Gateron Yellow, Razer Yellow |
+| Tactile | A small bump on the way | Everglide Oreo, Crystal Purple, Topre Purple, MX Brown, Alps Orange |
+| Clicky | A crisp click on every key | MX Blue ABS, MX Blue PBT, Box Jade |
 
-13 are recordings of real switches. The other 14 are blended from those recordings. On the page you can also set the echo, from none to a large room.
+All 18 are recordings of real keyboards: seven from [Mechvibes](https://mechvibes.com), four by [Josh Comeau](https://buttons.joshwcomeau.com) and seven given away by [Freesound](https://freesound.org) members. Each row of keys has up to four recordings that take turns, so fast typing never sounds looped. On the page you can also set the echo, from none to a large room.
 
 ### Take the sound to other sites
 
 The page only makes sound while you have it open. The Chrome extension works on every site you type in, and you can mute single sites. The volume slider changes color to show which levels are comfortable. It comes in light and dark and follows your system at first. Its panel is in English or Vietnamese, following your browser.
+
+If you like, turn on **Show typing speed**: while you type, a little keycap appears in the corner of the page with your words per minute, and leaves when you stop. It’s off by default.
 
 <p align="center">
   <img src="./images/extension.en.png" alt="The extension panel in light and dark: switches, a list of sounds and a volume slider" width="640">
@@ -66,11 +68,13 @@ The address bar, the new tab page and `chrome://` pages stay silent, because Chr
 
 ## Privacy
 
-Chrome warns that the extension can "read and change all your data on all websites", because it has to know when you type. It only passes on the key’s group and whether it went down or up, never the letter. It doesn’t store what you type, sends nothing off your computer, and stays silent in password fields.
+Chrome warns that the extension can "read and change all your data on all websites", because it has to know when you type. It only passes on the key’s group and whether it went down or up, never the letter. It doesn’t store what you type, sends nothing off your computer, and stays silent in password fields. The typing speed meter, if you turn it on, only counts how many letters appear and forgets them right away.
 
 ## Credits and licenses
 
-- Recordings: [kbsim](https://github.com/tplai/kbsim), MIT © Thomas Lai, trimmed and leveled.
+- MX Red, MX Brown, MX Blue, Everglide Oreo, Crystal Purple and Topre Purple: Keyboard sounds from [Mechvibes](https://mechvibes.com), © Hai Nguyen, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Some keys picked, press and release split, trimmed and leveled.
+- Leobog Reaper, NuPhy Raspberry, Silent Pink and Rubber Dome: [button-sounds](https://buttons.joshwcomeau.com), MIT © Josh Comeau, trimmed and leveled.
+- ThinkPad X220, Dell PS/2, Gateron Black, Gateron Yellow, Razer Yellow, Alps Orange and Box Jade: CC0 recordings on Freesound by [FlashTrauma](https://freesound.org/s/401801/), [SoundsofTheMachine](https://freesound.org/s/787667/), [el_boss](https://freesound.org/s/643559/) (Gateron Black, [Box Jade](https://freesound.org/s/643558/)), [zrrion](https://freesound.org/s/665075/), [loganzsound](https://freesound.org/s/878280/), [robni7](https://freesound.org/s/680714/).
 - Keycap shapes follow the measurements in [KeyV2](https://github.com/rsheldiii/KeyV2). 3D by [Three.js](https://threejs.org), MIT.
 - National Park typeface, OFL 1.1.
 
