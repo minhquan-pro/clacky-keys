@@ -23,7 +23,7 @@ Open [the page](https://minhquan-pro.github.io/clacky-keys/) on a computer and p
 
 ### Keys that sink with yours
 
-Keys on screen go down and come back up with your real ones. Keys on the left sound in your left ear, keys on the right in your right. Vietnamese input methods send extra fake keys; the page filters them so one press makes one sound.
+Keys on screen go down and come back up with your real ones. Click **Orbit view** and drag to look around the keyboard. Keys on the left sound in your left ear, keys on the right in your right. Vietnamese input methods send extra fake keys; the page filters them so one press makes one sound.
 
 ### Switch keyboards and scenes
 
