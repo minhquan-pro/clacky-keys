@@ -19,7 +19,7 @@ Mở [trang web](https://minhquan-pro.github.io/clacky-keys/) trên máy tính r
 
 ## Có gì trong này
 
-[Bàn phím 3D](#bàn-phím-lún-theo-tay-bạn) · [Khung cảnh](#đổi-bàn-phím-và-khung-cảnh) · [35 tiếng](#chọn-trong-35-tiếng) · [Tiện ích](#mang-tiếng-phím-sang-trang-khác)
+[Bàn phím 3D](#bàn-phím-lún-theo-tay-bạn) · [Khung cảnh](#đổi-bàn-phím-và-khung-cảnh) · [35 tiếng](#chọn-trong-35-tiếng) · [Quay phim](#quay-lại-đoạn-gõ-của-bạn) · [Tiện ích](#mang-tiếng-phím-sang-trang-khác)
 
 ### Bàn phím lún theo tay bạn
 
@@ -44,17 +44,40 @@ Ba bàn phím: 75% xanh rêu, 65% xám than và TKL be cổ điển. Năm khung 
 | Lách cách | Kêu tách rõ mỗi phím | MX Blue ABS, Box Jade, Buckling Spring, Box Navy |
 | Vui tai | Không phải phím cơ: giọt nước, bong bóng, tiếng đàn | Bubble, Raindrop, Marimba, Kalimba |
 
-25 tiếng thu từ bàn phím thật: tám tiếng của [kbsim](https://github.com/tplai/kbsim), bốn tiếng của [Mechvibes](https://mechvibes.com), ba tiếng của [Josh Comeau](https://buttons.joshwcomeau.com) và mười tiếng do người dùng [Freesound](https://freesound.org) tặng. Sáu tiếng pha từ các bản thu của kbsim, bốn tiếng vui tai tạo bằng code. Với Marimba và Kalimba, gõ gì cũng thành một câu nhạc nhỏ. Trên trang web còn chỉnh được độ vang, từ khô tới phòng lớn.
+25 tiếng thu từ bàn phím thật: tám tiếng của [kbsim](https://github.com/tplai/kbsim), bốn tiếng của [Mechvibes](https://mechvibes.com), ba tiếng của [Josh Comeau](https://buttons.joshwcomeau.com) và mười tiếng do người dùng [Freesound](https://freesound.org) tặng. Sáu tiếng pha từ các bản thu của kbsim, bốn tiếng vui tai tạo bằng code. Với Marimba và Kalimba, gõ gì cũng thành một câu nhạc nhỏ. Trên trang web còn chỉnh được độ vang, từ khô tới phòng lớn, và bấm **Mềm tai** để bớt chói. **Alt + M** (máy Mac: Option + M) tắt bật tiếng.
+
+### Quay lại đoạn gõ của bạn
+
+Bấm **Quay 10 giây** trên trang web, chờ đếm ngược rồi gõ. Bạn được một đoạn phim bàn phím 3D kèm tiếng, xem lại rồi tải về. Phim nằm trên máy bạn, không gửi đi đâu.
 
 ### Mang tiếng phím sang trang khác
 
 Trang web chỉ kêu khi bạn đang mở nó. Tiện ích Chrome kêu ở mọi trang bạn gõ, và tắt riêng được từng trang. Mỗi nhóm tiếng là một con vật: mèo, thỏ, gấu, gà, ong. Thả tim để giữ tiếng bạn thích ở ngoài. Kéo âm lượng tới đâu, bảng nói rõ mức đó tới đấy, và nhắc khi quá to. Có bản sáng và bản tối, ban đầu tự theo máy. Bảng có tiếng Việt và tiếng Anh, theo ngôn ngữ của trình duyệt.
+
+Đang có tab họp Google Meet hoặc Zoom thì mọi trang tự im, để cuộc họp không nghe tiếng phím. Đóng tab họp là kêu lại; cần kêu ngay ở trang nào thì gạt **Trang này**.
+
+Cần yên ngay thì bấm **Alt + Shift + M** (máy Mac: Option + Shift + M), bấm nữa là kêu lại. Bấm vào dòng phím tắt trong bảng để đổi sang tổ hợp khác. Nếu tiếng tới tai trễ, thường vì tai nghe Bluetooth, biểu tượng nháy dấu "!" và bảng nói nên đổi sang gì.
+
+Nghe hơi chói thì bấm **Mềm tai**: bớt âm gắt để gõ lâu đỡ mệt, dùng được với mọi tiếng.
 
 Thích thì bật thêm **Tốc độ gõ**: lúc bạn gõ, một bạn phím hiện ở góc trang cùng số từ mỗi phút, ngừng tay thì tự ẩn. Mặc định tắt.
 
 <p align="center">
   <img src="./images/extension.png" alt="Bảng của tiện ích, bản sáng và bản tối: con vật của tiếng đang dùng, hàng yêu thích và thanh âm lượng" width="640">
 </p>
+
+### Chỉnh theo ý bạn
+
+Bấm nút thanh trượt cạnh **Xem cả 35 tiếng** để mở **Tùy chỉnh**:
+
+- **Tạm im** 5, 15, 30 hoặc 60 phút rồi tự kêu lại.
+- **Chỉ kêu trong ô chữ**, hoặc **chỉ kêu ở trang đã chọn**.
+- **Tiếng riêng** cho từng trang, và **tiếng lệch trái phải** theo vị trí phím.
+- **Từng nhóm phím**: trộn tiếng khác cho Space, Enter… và chỉnh to nhỏ riêng.
+- **So sánh hai tiếng** trên cùng một đoạn gõ.
+- **Kiểm tra tiếng**: nói rõ vì sao trang này im, kèm nút sửa và nút nghe thử.
+- **Nhịp gõ** bảy ngày gần đây, tắt sẵn, chỉ lưu con số trên máy bạn.
+- **Chép cài đặt** để gửi bạn bè hoặc mang sang máy khác, không kèm danh sách trang.
 
 ## Cài tiện ích Chrome
 
@@ -69,7 +92,7 @@ Thanh địa chỉ, trang tab mới và các trang `chrome://` luôn im, vì Chr
 
 ## Riêng tư
 
-Chrome sẽ báo tiện ích "đọc và thay đổi dữ liệu trên mọi trang", vì nó phải biết lúc nào bạn gõ. Tiện ích chỉ chuyển đi nhóm phím và nhấn hay thả, không chuyển chữ cái nào. Nó không lưu chữ bạn gõ, không gửi gì ra khỏi máy, và luôn im ở ô mật khẩu. Đồng hồ tốc độ gõ, nếu bạn bật, chỉ đếm bao nhiêu chữ cái hiện ra rồi quên ngay.
+Chrome sẽ báo tiện ích "đọc và thay đổi dữ liệu trên mọi trang", vì nó phải biết lúc nào bạn gõ. Tiện ích chỉ chuyển đi nhóm phím và nhấn hay thả (thêm bên trái, giữa hay phải nếu bạn bật tiếng lệch trái phải), không chuyển chữ cái nào. Nó không lưu chữ bạn gõ, không gửi gì ra khỏi máy, và luôn im ở ô mật khẩu. Đồng hồ tốc độ gõ, nếu bạn bật, chỉ đếm bao nhiêu chữ cái hiện ra rồi quên ngay. **Nhịp gõ**, nếu bạn bật, lưu vài con số mỗi ngày trên máy bạn và xóa được bất cứ lúc nào.
 
 ## Nguồn và giấy phép
 

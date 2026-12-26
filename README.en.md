@@ -19,7 +19,7 @@ Open [the page](https://minhquan-pro.github.io/clacky-keys/) on a computer and p
 
 ## What you get
 
-[3D keyboard](#keys-that-sink-with-yours) · [Scenes](#switch-keyboards-and-scenes) · [35 sounds](#pick-from-35-sounds) · [Extension](#take-the-sound-to-other-sites)
+[3D keyboard](#keys-that-sink-with-yours) · [Scenes](#switch-keyboards-and-scenes) · [35 sounds](#pick-from-35-sounds) · [Record](#record-your-typing) · [Extension](#take-the-sound-to-other-sites)
 
 ### Keys that sink with yours
 
@@ -44,17 +44,40 @@ Three keyboards: a moss green 75%, a charcoal 65% and a classic beige TKL. Five 
 | Clicky | A crisp click on every key | MX Blue ABS, Box Jade, Buckling Spring, Box Navy |
 | Fun | Not a keyboard at all: drops, bubbles, music | Bubble, Raindrop, Marimba, Kalimba |
 
-25 are recordings of real keyboards: eight from [kbsim](https://github.com/tplai/kbsim), four from [Mechvibes](https://mechvibes.com), three by [Josh Comeau](https://buttons.joshwcomeau.com) and ten given away by [Freesound](https://freesound.org) members. Another six are blended from the kbsim recordings, and the four fun ones are made in code. With Marimba and Kalimba, anything you type turns into a little tune. On the page you can also set the echo, from none to a large room.
+25 are recordings of real keyboards: eight from [kbsim](https://github.com/tplai/kbsim), four from [Mechvibes](https://mechvibes.com), three by [Josh Comeau](https://buttons.joshwcomeau.com) and ten given away by [Freesound](https://freesound.org) members. Another six are blended from the kbsim recordings, and the four fun ones are made in code. With Marimba and Kalimba, anything you type turns into a little tune. On the page you can also set the echo, from none to a large room, and press **Gentle** to soften any sound. **Alt + M** (Option + M on a Mac) turns the sound off and on.
+
+### Record your typing
+
+Press **Record 10 s** on the page, wait for the countdown and type. You get a short video of the 3D keyboard with sound, to watch and download. It stays on your device.
 
 ### Take the sound to other sites
 
 The page only makes sound while you have it open. The Chrome extension works on every site you type in, and you can mute single sites. Each sound group is an animal: cat, bunny, bear, chick or bee. Tap the heart to keep the sounds you like close by. The volume slider tells you how loud each level is and warns you when it’s too much. It comes in light and dark and follows your system at first. Its panel is in English or Vietnamese, following your browser.
+
+While a Google Meet or Zoom call is open in a tab, every site goes quiet, so your meeting doesn’t hear your keys. Close the call and the sound returns, or flip **This site** to hear one site right away.
+
+Need quiet right now? Press **Alt + Shift + M** (Option + Shift + M on a Mac), and press it again to bring the sound back. Click the shortcut in the menu to change it. If the sound reaches you late, usually because of Bluetooth headphones, the icon flashes a "!" and the menu tells you what to switch to.
+
+If a sound feels sharp, press **Gentle**: it takes the edge off for long typing, and works with every sound.
 
 If you like, turn on **Speed**: while you type, a little keycap appears in the corner of the page with your words per minute, and leaves when you stop. It’s off by default.
 
 <p align="center">
   <img src="./images/extension.en.png" alt="The extension panel in light and dark: the animal for the current sound, favorites and a volume slider" width="640">
 </p>
+
+### Make it yours
+
+Click the sliders button next to **See all 35 sounds** to open **Customize**:
+
+- **Snooze** for 5, 15, 30 or 60 minutes; the sound returns by itself.
+- Play **only in text fields**, or **only on sites you pick**.
+- A **different sound for each site**, and **left and right sound** that follows the key’s position.
+- **Key groups**: give Space, Enter and others their own sound and level.
+- **Compare two sounds** on the same bit of typing.
+- **Sound check**: tells you why a site is quiet, with a button to fix it and one to play a test.
+- **Typing stats** for the last seven days, off by default, numbers only, kept on your device.
+- **Copy settings** to a friend or another computer, without your list of sites.
 
 ## Install the Chrome extension
 
@@ -69,7 +92,7 @@ The address bar, the new tab page and `chrome://` pages stay silent, because Chr
 
 ## Privacy
 
-Chrome warns that the extension can "read and change all your data on all websites", because it has to know when you type. It only passes on the key’s group and whether it went down or up, never the letter. It doesn’t store what you type, sends nothing off your computer, and stays silent in password fields. The typing speed meter, if you turn it on, only counts how many letters appear and forgets them right away.
+Chrome warns that the extension can "read and change all your data on all websites", because it has to know when you type. It only passes on the key’s group and whether it went down or up (plus left, middle or right if you turn on left and right sound), never the letter. It doesn’t store what you type, sends nothing off your computer, and stays silent in password fields. The typing speed meter, if you turn it on, only counts how many letters appear and forgets them right away. **Typing stats**, if you turn them on, keep a few numbers per day on your device, and you can erase them any time.
 
 ## Credits and licenses
 
