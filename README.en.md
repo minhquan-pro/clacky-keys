@@ -19,7 +19,7 @@ Open [the page](https://minhquan-pro.github.io/clacky-keys/) on a computer and p
 
 ## What you get
 
-[3D keyboard](#keys-that-sink-with-yours) · [Scenes](#switch-keyboards-and-scenes) · [35 sounds](#pick-from-35-sounds) · [Record](#record-your-typing) · [Extension](#take-the-sound-to-other-sites)
+[3D keyboard](#keys-that-sink-with-yours) · [Scenes](#switch-keyboards-and-scenes) · [35 sounds](#pick-from-35-sounds) · [Typing test](#test-your-typing-speed) · [Record](#record-your-typing) · [Extension](#take-the-sound-to-other-sites)
 
 ### Keys that sink with yours
 
@@ -47,6 +47,10 @@ Three keyboards: a moss green 75%, a charcoal 65% and a classic beige TKL. Five 
 25 are recordings of real keyboards: eight from [kbsim](https://github.com/tplai/kbsim), four from [Mechvibes](https://mechvibes.com), three by [Josh Comeau](https://buttons.joshwcomeau.com) and ten given away by [Freesound](https://freesound.org) members. Another six are blended from the kbsim recordings, and the four fun ones are made in code. With Marimba and Kalimba, anything you type turns into a little tune. On the page you can also set the echo, from none to a large room, and press **Gentle** to soften any sound. **Alt + M** (Option + M on a Mac) turns the sound off and on.
 
 The extension adds a 36th sound to the linear group: Keychron K10, also recorded from a real keyboard.
+
+### Test your typing speed
+
+The computer behind the keyboard runs a typing test. Type the words on its screen; the clock starts with your first key. Pick 15, 30 or 60 seconds, and English or Vietnamese words. At the end you see your words per minute, accuracy and personal best, kept on your device. Press **Tab** to restart.
 
 ### Record your typing
 

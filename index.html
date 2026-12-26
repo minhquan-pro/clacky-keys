@@ -6,8 +6,8 @@
 <title>Clacky Keys: gõ phím nghe tiếng bàn phím cơ</title>
 <meta name="description" content="Gõ trên bàn phím của bạn, nghe ra tiếng phím cơ. Bàn phím 3D lún theo từng phím.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='4 2 56 60'%3E%3Crect x='7' y='12' width='50' height='48' rx='13' fill='%23dba21f'/%3E%3Crect x='7' y='5' width='50' height='46' rx='13' fill='%23ffcf4a'/%3E%3Crect x='13' y='8' width='38' height='35' rx='10' fill='%23ffdc78'/%3E%3Ccircle cx='24' cy='24' r='3.6' fill='%232f3a26'/%3E%3Ccircle cx='40' cy='24' r='3.6' fill='%232f3a26'/%3E%3Cpath d='M25 31q7 7 14 0' fill='none' stroke='%232f3a26' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-B8tcNtrc.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DOTLX_K8.css">
+  <script type="module" crossorigin src="./assets/index-hD1SOY9w.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-sjsnqEVc.css">
 </head>
 <body>
 <main id="stage">
@@ -15,6 +15,12 @@
   <img id="photo" alt="" width="780" height="1040" loading="lazy" src="./keyboard.jpg">
   <header><b translate="no">Clacky Keys</b><nav><button id="extension" class="over" popovertarget="install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4.500a2 2 0 0 1 4 0V6h4v4h1.500a2 2 0 0 1 0 4H18v5H6v-5h1.500a2 2 0 0 0 0-4H6V6h4z"/></svg><span data-t="install"></span></button><button id="language" class="over"></button></nav></header>
   <h1 id="hello" data-t="hello">Gõ phím bất kỳ, nghe ra tiếng phím cơ</h1>
+  <div id="trial" class="hidden" hidden role="group" data-label="trial">
+    <input id="typed" type="text" data-label="trialInput" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done">
+    <button value="t15" data-t="trial15"></button><button value="t30" data-t="trial30"></button><button value="t60" data-t="trial60"></button>
+    <button value="vi" data-t="trialVi"></button><button value="en" data-t="trialEn"></button><button value="again" data-t="trialAgain"></button>
+  </div>
+  <p id="trialResult" class="hidden" role="status"></p>
   <div id="late" role="status"><p id="lateNote" hidden><span data-t="late"></span><button id="lateOk" data-t="lateOk"></button></p></div>
   <button id="previous" class="arrow over" data-label="previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
   <button id="next" class="arrow over" data-label="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>

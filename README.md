@@ -19,7 +19,7 @@ Mở [trang web](https://minhquan-pro.github.io/clacky-keys/) trên máy tính r
 
 ## Có gì trong này
 
-[Bàn phím 3D](#bàn-phím-lún-theo-tay-bạn) · [Khung cảnh](#đổi-bàn-phím-và-khung-cảnh) · [35 tiếng](#chọn-trong-35-tiếng) · [Quay phim](#quay-lại-đoạn-gõ-của-bạn) · [Tiện ích](#mang-tiếng-phím-sang-trang-khác)
+[Bàn phím 3D](#bàn-phím-lún-theo-tay-bạn) · [Khung cảnh](#đổi-bàn-phím-và-khung-cảnh) · [35 tiếng](#chọn-trong-35-tiếng) · [Gõ thử](#đo-tốc-độ-gõ) · [Quay phim](#quay-lại-đoạn-gõ-của-bạn) · [Tiện ích](#mang-tiếng-phím-sang-trang-khác)
 
 ### Bàn phím lún theo tay bạn
 
@@ -47,6 +47,10 @@ Ba bàn phím: 75% xanh rêu, 65% xám than và TKL be cổ điển. Năm khung 
 25 tiếng thu từ bàn phím thật: tám tiếng của [kbsim](https://github.com/tplai/kbsim), bốn tiếng của [Mechvibes](https://mechvibes.com), ba tiếng của [Josh Comeau](https://buttons.joshwcomeau.com) và mười tiếng do người dùng [Freesound](https://freesound.org) tặng. Sáu tiếng pha từ các bản thu của kbsim, bốn tiếng vui tai tạo bằng code. Với Marimba và Kalimba, gõ gì cũng thành một câu nhạc nhỏ. Trên trang web còn chỉnh được độ vang, từ khô tới phòng lớn, và bấm **Mềm tai** để bớt chói. **Alt + M** (máy Mac: Option + M) tắt bật tiếng.
 
 Tiện ích có thêm một tiếng thứ 36 trong nhóm Trơn: Keychron K10, cũng thu từ bàn phím thật.
+
+### Đo tốc độ gõ
+
+Màn hình máy tính sau bàn phím là một bài gõ thử. Cứ gõ theo chữ trên đó, đồng hồ chạy từ phím đầu tiên. Chọn 15, 30 hay 60 giây, từ tiếng Việt hay tiếng Anh; gõ bằng Telex, VNI đều được. Hết giờ bạn thấy số từ mỗi phút, độ chính xác và kỷ lục của mình, lưu trên máy bạn. Bấm **Tab** để làm lại.
 
 ### Quay lại đoạn gõ của bạn
 
