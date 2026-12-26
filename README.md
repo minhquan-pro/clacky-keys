@@ -46,6 +46,8 @@ Ba bàn phím: 75% xanh rêu, 65% xám than và TKL be cổ điển. Năm khung 
 
 25 tiếng thu từ bàn phím thật: tám tiếng của [kbsim](https://github.com/tplai/kbsim), bốn tiếng của [Mechvibes](https://mechvibes.com), ba tiếng của [Josh Comeau](https://buttons.joshwcomeau.com) và mười tiếng do người dùng [Freesound](https://freesound.org) tặng. Sáu tiếng pha từ các bản thu của kbsim, bốn tiếng vui tai tạo bằng code. Với Marimba và Kalimba, gõ gì cũng thành một câu nhạc nhỏ. Trên trang web còn chỉnh được độ vang, từ khô tới phòng lớn, và bấm **Mềm tai** để bớt chói. **Alt + M** (máy Mac: Option + M) tắt bật tiếng.
 
+Tiện ích có thêm một tiếng thứ 36 trong nhóm Trơn: Keychron K10, cũng thu từ bàn phím thật.
+
 ### Quay lại đoạn gõ của bạn
 
 Bấm **Quay 10 giây** trên trang web, chờ đếm ngược rồi gõ. Bạn được một đoạn phim bàn phím 3D kèm tiếng, xem lại rồi tải về. Phim nằm trên máy bạn, không gửi đi đâu.
@@ -68,7 +70,7 @@ Thích thì bật thêm **Tốc độ gõ**: lúc bạn gõ, một bạn phím h
 
 ### Chỉnh theo ý bạn
 
-Bấm nút thanh trượt cạnh **Xem cả 35 tiếng** để mở **Tùy chỉnh**:
+Bấm nút thanh trượt cạnh **Xem cả 36 tiếng** để mở **Tùy chỉnh**:
 
 - **Tạm im** 5, 15, 30 hoặc 60 phút rồi tự kêu lại.
 - **Chỉ kêu trong ô chữ**, hoặc **chỉ kêu ở trang đã chọn**.
@@ -99,7 +101,7 @@ Chrome sẽ báo tiện ích "đọc và thay đổi dữ liệu trên mọi tra
 - Tiếng MX Red, MX Blue ABS, Crystal Purple và Topre Purple: Keyboard sounds from [Mechvibes](https://mechvibes.com), © Hai Nguyen, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Đã chọn bớt phím, tách tiếng nhấn và thả, cắt khoảng lặng, cân độ to.
 - Tiếng Leobog Reaper, NuPhy Raspberry và Silent Pink: [button-sounds](https://buttons.joshwcomeau.com), MIT © Josh Comeau, đã cắt khoảng lặng và cân độ to.
 - Tiếng ThinkPad X220, Gateron Black, Razer Yellow, Alps Orange và Box Jade: bản thu CC0 trên Freesound của [FlashTrauma](https://freesound.org/s/401801/), [el_boss](https://freesound.org/s/643559/) (Gateron Black, [Box Jade](https://freesound.org/s/643558/)), [loganzsound](https://freesound.org/s/878280/), [robni7](https://freesound.org/s/680714/).
-- Bản thu CC0 khác trên Freesound gồm Rainy 75 ([Techrul](https://freesound.org/s/815614/)), Keychron ([uncouthtangents](https://freesound.org/s/721247/)), Gateron Red ([IRF1010N](https://freesound.org/s/583085/)), HHKB Topre 45g ([grcekh](https://freesound.org/s/546033/)), WhiteFox Hako Violet ([grcekh](https://freesound.org/s/546167/)).
+- Bản thu CC0 khác trên Freesound gồm Rainy 75 ([Techrul](https://freesound.org/s/815614/)), Keychron ([uncouthtangents](https://freesound.org/s/721247/)), Gateron Red ([IRF1010N](https://freesound.org/s/583085/)), HHKB Topre 45g ([grcekh](https://freesound.org/s/546033/)), WhiteFox Hako Violet ([grcekh](https://freesound.org/s/546167/)), và Keychron K10 của tiện ích ([Sadiquecat](https://freesound.org/s/789628/)).
 - Tiếng NovelKeys Cream, Gateron Black Ink, Turquoise Tealios, MX Black, Holy Panda, MX Brown, Buckling Spring và Box Navy: [kbsim](https://github.com/tplai/kbsim), MIT © Thomas Lai, đã cắt khoảng lặng và cân độ to. Cloud, Butter, Mochi, Honey, Almond và Macaron pha từ các bản thu của kbsim.
 - Hình dáng keycap theo số đo của [KeyV2](https://github.com/rsheldiii/KeyV2). Hình 3D vẽ bằng [Three.js](https://threejs.org), MIT.
 - Phông chữ: [Be Vietnam Pro](https://github.com/bettergui/BeVietnamPro) trong tiện ích, National Park trên trang web, đều theo giấy phép OFL 1.1.
