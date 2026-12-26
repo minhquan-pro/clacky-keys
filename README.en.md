@@ -17,6 +17,14 @@
 
 Open [the page](https://minhquan-pro.github.io/clacky-keys/) on a computer and press any key. There is nothing to install and no account.
 
+## Watch the video
+
+<p align="center">
+  <a href="https://youtu.be/PLvlPkjd0Io"><img src="./images/video.en.jpg" alt="Click to watch the Clacky Keys video on YouTube" width="640"></a>
+  <br>
+  <sub>45 seconds with sound, on YouTube. On-screen text is in Vietnamese.</sub>
+</p>
+
 ## What you get
 
 [3D keyboard](#keys-that-sink-with-yours) · [Scenes](#switch-keyboards-and-scenes) · [35 sounds](#pick-from-35-sounds) · [Typing test](#test-your-typing-speed) · [Record](#record-your-typing) · [Extension](#take-the-sound-to-other-sites)

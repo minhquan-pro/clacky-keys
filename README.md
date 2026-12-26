@@ -17,6 +17,14 @@
 
 Mở [trang web](https://minhquan-pro.github.io/clacky-keys/) trên máy tính rồi gõ một phím bất kỳ. Không cần cài gì, không cần tài khoản.
 
+## Xem video
+
+<p align="center">
+  <a href="https://youtu.be/PLvlPkjd0Io"><img src="./images/video.jpg" alt="Bấm để xem video giới thiệu Clacky Keys trên YouTube" width="640"></a>
+  <br>
+  <sub>Video 45 giây có tiếng, mở trên YouTube.</sub>
+</p>
+
 ## Có gì trong này
 
 [Bàn phím 3D](#bàn-phím-lún-theo-tay-bạn) · [Khung cảnh](#đổi-bàn-phím-và-khung-cảnh) · [35 tiếng](#chọn-trong-35-tiếng) · [Gõ thử](#đo-tốc-độ-gõ) · [Quay phim](#quay-lại-đoạn-gõ-của-bạn) · [Tiện ích](#mang-tiếng-phím-sang-trang-khác)
