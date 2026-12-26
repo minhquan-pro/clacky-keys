@@ -62,19 +62,19 @@ The page only makes sound while you have it open. The Chrome extension works on 
 
 While a Google Meet or Zoom call is open in a tab, every site goes quiet, so your meeting doesn’t hear your keys. Close the call and the sound returns, or flip **This site** to hear one site right away.
 
-Need quiet right now? Press **Alt + Shift + M** (Option + Shift + M on a Mac), and press it again to bring the sound back. Click the shortcut in the menu to change it. If the sound reaches you late, usually because of Bluetooth headphones, the icon flashes a "!" and the menu tells you what to switch to.
+Need quiet right now? Press **Alt + Shift + M** (Option + Shift + M on a Mac), and press it again to bring the sound back. To change it, open **Customize** and click the shortcut row. If the sound reaches you late, usually because of Bluetooth headphones, the icon flashes a "!" and the menu tells you what to switch to.
 
 If a sound feels sharp, press **Gentle**: it takes the edge off for long typing, and works with every sound.
 
-If you like, turn on **Speed**: while you type, a little keycap appears in the corner of the page with your words per minute, and leaves when you stop. It’s off by default.
+If you like, turn on **Speed**: while you type, a little keycap appears in the corner of the page with your words per minute, and leaves when you stop. Only words spelled correctly in English or Vietnamese count, so random keys don’t. It’s off by default.
 
 <p align="center">
-  <img src="./images/extension.en.png" alt="The extension panel in light and dark: the animal for the current sound, favorites and a volume slider" width="640">
+  <img src="./images/extension.en.png" alt="The extension panel by day and by night: the animal for the current sound on a grassy hill, with favorites and a volume slider below" width="640">
 </p>
 
 ### Make it yours
 
-Click the sliders button next to **See all 36 sounds** to open **Customize**:
+Click **Customize** at the bottom of the panel:
 
 - **Snooze** for 5, 15, 30 or 60 minutes; the sound returns by itself.
 - Play **only in text fields**, or **only on sites you pick**.
@@ -98,7 +98,7 @@ The address bar, the new tab page and `chrome://` pages stay silent, because Chr
 
 ## Privacy
 
-Chrome warns that the extension can "read and change all your data on all websites", because it has to know when you type. It only passes on the key’s group and whether it went down or up (plus left, middle or right if you turn on left and right sound), never the letter. It doesn’t store what you type, sends nothing off your computer, and stays silent in password fields. The typing speed meter, if you turn it on, only counts how many letters appear and forgets them right away. **Typing stats**, if you turn them on, keep a few numbers per day on your device, and you can erase them any time.
+Chrome warns that the extension can "read and change all your data on all websites", because it has to know when you type. It only passes on the key’s group and whether it went down or up (plus left, middle or right if you turn on left and right sound), never the letter. It doesn’t store what you type, sends nothing off your computer, and stays silent in password fields. The typing speed meter, if you turn it on, checks the spelling of the word you just typed inside the page, then forgets it. **Typing stats**, if you turn them on, keep a few numbers per day on your device, and you can erase them any time.
 
 ## Credits and licenses
 
@@ -109,6 +109,7 @@ Chrome warns that the extension can "read and change all your data on all websit
 - NovelKeys Cream, Gateron Black Ink, Turquoise Tealios, MX Black, Holy Panda, MX Brown, Buckling Spring and Box Navy: [kbsim](https://github.com/tplai/kbsim), MIT © Thomas Lai, trimmed and leveled. Cloud, Butter, Mochi, Honey, Almond and Macaron are blended from kbsim recordings.
 - Keycap shapes follow the measurements in [KeyV2](https://github.com/rsheldiii/KeyV2). 3D by [Three.js](https://threejs.org), MIT.
 - Typefaces: [Be Vietnam Pro](https://github.com/bettergui/BeVietnamPro) in the extension, National Park on the web page, both OFL 1.1.
+- English word list for the spelling check: [SCOWL](http://wordlist.aspell.net), © Kevin Atkinson, via [wordlist-english](https://www.npmjs.com/package/wordlist-english).
 
 Not affiliated with any keyboard or switch maker.
 

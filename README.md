@@ -62,19 +62,19 @@ Trang web chỉ kêu khi bạn đang mở nó. Tiện ích Chrome kêu ở mọi
 
 Đang có tab họp Google Meet hoặc Zoom thì mọi trang tự im, để cuộc họp không nghe tiếng phím. Đóng tab họp là kêu lại; cần kêu ngay ở trang nào thì gạt **Trang này**.
 
-Cần yên ngay thì bấm **Alt + Shift + M** (máy Mac: Option + Shift + M), bấm nữa là kêu lại. Bấm vào dòng phím tắt trong bảng để đổi sang tổ hợp khác. Nếu tiếng tới tai trễ, thường vì tai nghe Bluetooth, biểu tượng nháy dấu "!" và bảng nói nên đổi sang gì.
+Cần yên ngay thì bấm **Alt + Shift + M** (máy Mac: Option + Shift + M), bấm nữa là kêu lại. Muốn đổi sang tổ hợp khác thì vào **Tùy chỉnh**, bấm dòng phím tắt. Nếu tiếng tới tai trễ, thường vì tai nghe Bluetooth, biểu tượng nháy dấu "!" và bảng nói nên đổi sang gì.
 
 Nghe hơi chói thì bấm **Mềm tai**: bớt âm gắt để gõ lâu đỡ mệt, dùng được với mọi tiếng.
 
-Thích thì bật thêm **Tốc độ gõ**: lúc bạn gõ, một bạn phím hiện ở góc trang cùng số từ mỗi phút, ngừng tay thì tự ẩn. Mặc định tắt.
+Thích thì bật thêm **Tốc độ gõ**: lúc bạn gõ, một bạn phím hiện ở góc trang cùng số từ mỗi phút, ngừng tay thì tự ẩn. Chỉ từ viết đúng chính tả tiếng Việt hoặc tiếng Anh mới được tính, gõ bừa thì không. Mặc định tắt.
 
 <p align="center">
-  <img src="./images/extension.png" alt="Bảng của tiện ích, bản sáng và bản tối: con vật của tiếng đang dùng, hàng yêu thích và thanh âm lượng" width="640">
+  <img src="./images/extension.png" alt="Bảng của tiện ích, ban ngày và ban đêm: con vật của tiếng đang dùng đứng trên đồi cỏ, bên dưới là hàng yêu thích và thanh âm lượng" width="640">
 </p>
 
 ### Chỉnh theo ý bạn
 
-Bấm nút thanh trượt cạnh **Xem cả 36 tiếng** để mở **Tùy chỉnh**:
+Bấm **Tùy chỉnh** ở cuối bảng:
 
 - **Tạm im** 5, 15, 30 hoặc 60 phút rồi tự kêu lại.
 - **Chỉ kêu trong ô chữ**, hoặc **chỉ kêu ở trang đã chọn**.
@@ -98,7 +98,7 @@ Thanh địa chỉ, trang tab mới và các trang `chrome://` luôn im, vì Chr
 
 ## Riêng tư
 
-Chrome sẽ báo tiện ích "đọc và thay đổi dữ liệu trên mọi trang", vì nó phải biết lúc nào bạn gõ. Tiện ích chỉ chuyển đi nhóm phím và nhấn hay thả (thêm bên trái, giữa hay phải nếu bạn bật tiếng lệch trái phải), không chuyển chữ cái nào. Nó không lưu chữ bạn gõ, không gửi gì ra khỏi máy, và luôn im ở ô mật khẩu. Đồng hồ tốc độ gõ, nếu bạn bật, chỉ đếm bao nhiêu chữ cái hiện ra rồi quên ngay. **Nhịp gõ**, nếu bạn bật, lưu vài con số mỗi ngày trên máy bạn và xóa được bất cứ lúc nào.
+Chrome sẽ báo tiện ích "đọc và thay đổi dữ liệu trên mọi trang", vì nó phải biết lúc nào bạn gõ. Tiện ích chỉ chuyển đi nhóm phím và nhấn hay thả (thêm bên trái, giữa hay phải nếu bạn bật tiếng lệch trái phải), không chuyển chữ cái nào. Nó không lưu chữ bạn gõ, không gửi gì ra khỏi máy, và luôn im ở ô mật khẩu. Đồng hồ tốc độ gõ, nếu bạn bật, xem từ vừa gõ có đúng chính tả không ngay trong trang rồi quên ngay. **Nhịp gõ**, nếu bạn bật, lưu vài con số mỗi ngày trên máy bạn và xóa được bất cứ lúc nào.
 
 ## Nguồn và giấy phép
 
@@ -109,6 +109,7 @@ Chrome sẽ báo tiện ích "đọc và thay đổi dữ liệu trên mọi tra
 - Tiếng NovelKeys Cream, Gateron Black Ink, Turquoise Tealios, MX Black, Holy Panda, MX Brown, Buckling Spring và Box Navy: [kbsim](https://github.com/tplai/kbsim), MIT © Thomas Lai, đã cắt khoảng lặng và cân độ to. Cloud, Butter, Mochi, Honey, Almond và Macaron pha từ các bản thu của kbsim.
 - Hình dáng keycap theo số đo của [KeyV2](https://github.com/rsheldiii/KeyV2). Hình 3D vẽ bằng [Three.js](https://threejs.org), MIT.
 - Phông chữ: [Be Vietnam Pro](https://github.com/bettergui/BeVietnamPro) trong tiện ích, National Park trên trang web, đều theo giấy phép OFL 1.1.
+- Danh sách từ tiếng Anh để chấm chính tả: [SCOWL](http://wordlist.aspell.net), © Kevin Atkinson, qua gói [wordlist-english](https://www.npmjs.com/package/wordlist-english).
 
 Dự án không liên kết với hãng bàn phím hay switch nào.
 
