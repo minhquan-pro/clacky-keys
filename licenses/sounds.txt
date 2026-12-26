@@ -27,6 +27,11 @@ SOFTWARE.
    Razer Yellow: loganzsound, https://freesound.org/s/878280/
    Alps Orange: robni7, https://freesound.org/s/680714/
    Box Jade: el_boss, https://freesound.org/s/643558/
+   Rainy 75: Techrul, https://freesound.org/s/815614/
+   Keychron: uncouthtangents, https://freesound.org/s/721247/
+   Gateron Red: IRF1010N, https://freesound.org/s/583085/
+   HHKB Topre 45g: grcekh, https://freesound.org/s/546033/
+   WhiteFox Hako Violet: grcekh, https://freesound.org/s/546167/
    Changes made: single key presses cut out, mixed to mono, low rumble filtered, loudness leveled.
 
 4. NovelKeys Cream, Gateron Black Ink, Turquoise Tealios, MX Black, Holy Panda, MX Brown, Buckling Spring, Box Navy

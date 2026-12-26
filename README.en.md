@@ -19,7 +19,7 @@ Open [the page](https://minhquan-pro.github.io/clacky-keys/) on a computer and p
 
 ## What you get
 
-[3D keyboard](#keys-that-sink-with-yours) · [Scenes](#switch-keyboards-and-scenes) · [30 sounds](#pick-from-30-sounds) · [Extension](#take-the-sound-to-other-sites)
+[3D keyboard](#keys-that-sink-with-yours) · [Scenes](#switch-keyboards-and-scenes) · [35 sounds](#pick-from-35-sounds) · [Extension](#take-the-sound-to-other-sites)
 
 ### Keys that sink with yours
 
@@ -34,17 +34,17 @@ Three keyboards: a moss green 75%, a charcoal 65% and a classic beige TKL. Five 
   <img src="./images/beige.jpg" alt="A beige TKL keyboard in an old office" width="410">
 </p>
 
-### Pick from 30 sounds
+### Pick from 35 sounds
 
 | Group | How it sounds | Sounds |
 |---|---|---|
-| Linear | Smooth all the way down | MX Red, Leobog Reaper, NuPhy Raspberry, Gateron Black, Razer Yellow, NovelKeys Cream, Gateron Black Ink, Turquoise Tealios, MX Black, Honey, Almond, Macaron |
-| Soft | Quiet and soft, easy for long typing | Silent Pink, ThinkPad X220, Cloud, Butter, Mochi |
-| Tactile | A small bump on the way | Topre Purple, Crystal Purple, Alps Orange, Holy Panda, MX Brown |
+| Linear | Smooth all the way down | MX Red, Leobog Reaper, NuPhy Raspberry, Gateron Black, Razer Yellow, NovelKeys Cream, Gateron Black Ink, Turquoise Tealios, MX Black, Honey, Almond, Macaron, Gateron Red |
+| Soft | Quiet and soft, easy for long typing | Silent Pink, ThinkPad X220, Cloud, Butter, Mochi, Rainy 75, Keychron |
+| Tactile | A small bump on the way | Topre Purple, Crystal Purple, Alps Orange, Holy Panda, MX Brown, HHKB Topre 45g, WhiteFox Hako Violet |
 | Clicky | A crisp click on every key | MX Blue ABS, Box Jade, Buckling Spring, Box Navy |
 | Fun | Not a keyboard at all: drops, bubbles, music | Bubble, Raindrop, Marimba, Kalimba |
 
-20 are recordings of real keyboards: eight from [kbsim](https://github.com/tplai/kbsim), four from [Mechvibes](https://mechvibes.com), three by [Josh Comeau](https://buttons.joshwcomeau.com) and five given away by [Freesound](https://freesound.org) members. Another six are blended from the kbsim recordings, and the four fun ones are made in code. With Marimba and Kalimba, anything you type turns into a little tune. On the page you can also set the echo, from none to a large room.
+25 are recordings of real keyboards: eight from [kbsim](https://github.com/tplai/kbsim), four from [Mechvibes](https://mechvibes.com), three by [Josh Comeau](https://buttons.joshwcomeau.com) and ten given away by [Freesound](https://freesound.org) members. Another six are blended from the kbsim recordings, and the four fun ones are made in code. With Marimba and Kalimba, anything you type turns into a little tune. On the page you can also set the echo, from none to a large room.
 
 ### Take the sound to other sites
 
@@ -76,6 +76,7 @@ Chrome warns that the extension can "read and change all your data on all websit
 - MX Red, MX Blue ABS, Crystal Purple and Topre Purple: Keyboard sounds from [Mechvibes](https://mechvibes.com), © Hai Nguyen, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Some keys picked, press and release split, trimmed and leveled.
 - Leobog Reaper, NuPhy Raspberry and Silent Pink: [button-sounds](https://buttons.joshwcomeau.com), MIT © Josh Comeau, trimmed and leveled.
 - ThinkPad X220, Gateron Black, Razer Yellow, Alps Orange and Box Jade: CC0 recordings on Freesound by [FlashTrauma](https://freesound.org/s/401801/), [el_boss](https://freesound.org/s/643559/) (Gateron Black, [Box Jade](https://freesound.org/s/643558/)), [loganzsound](https://freesound.org/s/878280/), [robni7](https://freesound.org/s/680714/).
+- Other CC0 recordings from Freesound include Rainy 75 ([Techrul](https://freesound.org/s/815614/)), Keychron ([uncouthtangents](https://freesound.org/s/721247/)), Gateron Red ([IRF1010N](https://freesound.org/s/583085/)), HHKB Topre 45g ([grcekh](https://freesound.org/s/546033/)), WhiteFox Hako Violet ([grcekh](https://freesound.org/s/546167/)).
 - NovelKeys Cream, Gateron Black Ink, Turquoise Tealios, MX Black, Holy Panda, MX Brown, Buckling Spring and Box Navy: [kbsim](https://github.com/tplai/kbsim), MIT © Thomas Lai, trimmed and leveled. Cloud, Butter, Mochi, Honey, Almond and Macaron are blended from kbsim recordings.
 - Keycap shapes follow the measurements in [KeyV2](https://github.com/rsheldiii/KeyV2). 3D by [Three.js](https://threejs.org), MIT.
 - Typefaces: [Be Vietnam Pro](https://github.com/bettergui/BeVietnamPro) in the extension, National Park on the web page, both OFL 1.1.
