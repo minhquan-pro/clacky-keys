@@ -62,7 +62,7 @@ The computer behind the keyboard runs a typing test. Type the words on its scree
 
 ### Record your typing
 
-Press **Record 10 s** on the page, wait for the countdown and type. You get a short video of the 3D keyboard with sound, to watch and download. It stays on your device.
+Press **Record** on the page, wait for the countdown and type. The video lasts 15, 30 or 60 seconds, whichever you picked on the computer screen. You get a short video of the 3D keyboard with sound, to watch and download. It stays on your device.
 
 ### Take the sound to other sites
 

@@ -62,7 +62,7 @@ Màn hình máy tính sau bàn phím là một bài gõ thử. Cứ gõ theo ch�
 
 ### Quay lại đoạn gõ của bạn
 
-Bấm **Quay 10 giây** trên trang web, chờ đếm ngược rồi gõ. Bạn được một đoạn phim bàn phím 3D kèm tiếng, xem lại rồi tải về. Phim nằm trên máy bạn, không gửi đi đâu.
+Bấm **Quay** trên trang web, chờ đếm ngược rồi gõ. Phim dài đúng 15, 30 hoặc 60 giây, theo số giây bạn chọn trên màn hình máy tính. Bạn được một đoạn phim bàn phím 3D kèm tiếng, xem lại rồi tải về. Phim nằm trên máy bạn, không gửi đi đâu.
 
 ### Mang tiếng phím sang trang khác
 
