@@ -31,7 +31,11 @@ Open [the page](https://minhquan-pro.github.io/clacky-keys/) on a computer and p
 
 ### Keys that sink with yours
 
-Keys on screen go down and come back up with your real ones. Click **Orbit view** for a closer look: drag to go all the way around, scroll to zoom in and out. Keys on the left sound in your left ear, keys on the right in your right. Vietnamese input methods send extra fake keys; the page filters them so one press makes one sound.
+Keys on screen go down and come back up with your real ones. Click **Orbit view** for a closer look: drag to go all the way around, scroll in for detail or out to see the whole room. Keys on the left sound in your left ear, keys on the right in your right. Vietnamese input methods send extra fake keys; the page filters them so one press makes one sound.
+
+<p align="center">
+  <img src="./images/room.en.jpg" alt="The café from further back: a marble table with the computer and keyboard, bentwood chairs, two potted plants and a checkered floor" width="760">
+</p>
 
 ### Switch keyboards and scenes
 

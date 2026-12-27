@@ -31,7 +31,11 @@ Mở [trang web](https://minhquan-pro.github.io/clacky-keys/) trên máy tính r
 
 ### Bàn phím lún theo tay bạn
 
-Phím trên màn hình lún xuống và nảy lên cùng lúc với phím thật. Bấm **Xoay góc nhìn** để ngắm kỹ: kéo chuột xoay trọn vòng, lăn chuột để lại gần hoặc lùi ra xa. Phím bên trái kêu ở tai trái, phím bên phải kêu ở tai phải. Bộ gõ tiếng Việt gửi thêm phím giả thì trang lọc bớt, để một lần gõ chỉ kêu một tiếng.
+Phím trên màn hình lún xuống và nảy lên cùng lúc với phím thật. Bấm **Xoay góc nhìn** để ngắm kỹ: kéo chuột xoay trọn vòng, lăn chuột để lại gần, hoặc lùi ra xa để thấy cả căn phòng. Phím bên trái kêu ở tai trái, phím bên phải kêu ở tai phải. Bộ gõ tiếng Việt gửi thêm phím giả thì trang lọc bớt, để một lần gõ chỉ kêu một tiếng.
+
+<p align="center">
+  <img src="./images/room.jpg" alt="Lùi ra xa trong quán cà phê: bàn đá có máy tính và bàn phím, ghế gỗ uốn, hai chậu cây và sàn gạch ca rô" width="760">
+</p>
 
 ### Đổi bàn phím và khung cảnh
 
