@@ -1,1 +1,0 @@
-import{n}from"./text-VYtE7Zg2.js";import{n as e,t}from"./text-0ttn15Qq.js";var r=n(navigator.languages),i=document.getElementById(`copy`);e(r),document.getElementById(`load`).classList.add(`done`),i.addEventListener(`click`,async()=>{try{await navigator.clipboard.writeText(location.href),i.textContent=t[r].copied}catch{i.textContent=location.href}});
