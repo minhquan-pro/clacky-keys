@@ -60,7 +60,7 @@ The extension adds a 36th sound to the linear group: Keychron K10, also recorded
 
 ### Test your typing speed
 
-The computer behind the keyboard runs a typing test. Type the words on its screen; the clock starts with your first key. Pick 15, 30 or 60 seconds, and English or Vietnamese words. At the end you see your words per minute, accuracy and personal best, kept on your device. Press **Tab** to restart.
+The computer behind the keyboard runs a typing test. Type the words on its screen; the clock starts with your first key. Pick 15, 30 or 60 seconds, and English or Vietnamese words. At the end you see your words per minute, accuracy and personal best, kept on your device. Switching the keyboard or the scene gives you new words; press **Tab** to restart.
 
 ### Record your typing
 

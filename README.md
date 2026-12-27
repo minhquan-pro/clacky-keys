@@ -60,7 +60,7 @@ Tiện ích có thêm một tiếng thứ 36 trong nhóm Trơn: Keychron K10, c�
 
 ### Đo tốc độ gõ
 
-Màn hình máy tính sau bàn phím là một bài gõ thử. Cứ gõ theo chữ trên đó, đồng hồ chạy từ phím đầu tiên. Chọn 15, 30 hay 60 giây, từ tiếng Việt hay tiếng Anh; gõ bằng Telex, VNI đều được. Hết giờ bạn thấy số từ mỗi phút, độ chính xác và kỷ lục của mình, lưu trên máy bạn. Bấm **Tab** để làm lại.
+Màn hình máy tính sau bàn phím là một bài gõ thử. Cứ gõ theo chữ trên đó, đồng hồ chạy từ phím đầu tiên. Chọn 15, 30 hay 60 giây, từ tiếng Việt hay tiếng Anh; gõ bằng Telex, VNI đều được. Hết giờ bạn thấy số từ mỗi phút, độ chính xác và kỷ lục của mình, lưu trên máy bạn. Đổi bàn phím hay khung cảnh là có chữ mới; muốn làm lại thì bấm **Tab**.
 
 ### Quay lại đoạn gõ của bạn
 
