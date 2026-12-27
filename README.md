@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://minhquan-pro.github.io/clacky-keys/"><img src="./images/moss.jpg" alt="Bàn phím cơ 3D vỏ xanh rêu trên bàn gỗ có nắng" width="760"></a>
+  <a href="https://minhquan-pro.github.io/clacky-keys/"><img src="./images/moss.jpg" alt="Bàn phím cơ 3D vỏ xanh rêu trên bàn gỗ có nắng, phía sau là màn hình có bài gõ thử" width="760"></a>
 </p>
 
 <p align="center"><sub><strong>Tiếng Việt</strong> · <a href="./README.en.md">English</a></sub></p>
@@ -39,7 +39,9 @@ Ba bàn phím: 75% xanh rêu, 65% xám than và TKL be cổ điển. Năm khung 
 
 <p align="center">
   <img src="./images/charcoal.jpg" alt="Bàn phím 65% xám than cạnh cửa sổ đêm mưa" width="410">
+  <img src="./images/cafe.jpg" alt="Bàn phím 75% xanh rêu trong quán cà phê buổi sáng" width="410">
   <img src="./images/beige.jpg" alt="Bàn phím TKL màu be trong văn phòng xưa" width="410">
+  <img src="./images/garden.jpg" alt="Bàn phím 65% xám than nhìn ra vườn Nhật" width="410">
 </p>
 
 ### Chọn trong 35 tiếng
@@ -95,12 +97,14 @@ Bấm **Tùy chỉnh** ở cuối bảng:
 
 ## Cài tiện ích Chrome
 
-Tiện ích chưa có trên Chrome Web Store nên phải cài tay. Cần Chrome 120 trở lên, hoặc trình duyệt cùng họ như Edge.
+Mở [Clacky Keys trên Chrome Web Store](https://chromewebstore.google.com/detail/dminhdjmobfdgamkcolifjhehjkcdhhk), bấm **Thêm vào Chrome**, rồi gõ ở một trang web bất kỳ. Cần Chrome 120 trở lên, hoặc trình duyệt cùng họ như Edge.
+
+Bản trên cửa hàng đang là 0.7.0, có 27 tiếng. Những gì kể ở trên thuộc bản 0.10.1, sẽ lên cửa hàng sau khi được duyệt. Muốn dùng ngay thì cài tay:
 
 1. [Tải clacky-keys.zip](https://minhquan-pro.github.io/clacky-keys/clacky-keys.zip) rồi giải nén. Giữ lại thư mục này, xóa đi là mất tiện ích.
 2. Mở `chrome://extensions`, bật **Developer mode** (Chế độ dành cho nhà phát triển).
 3. Bấm **Load unpacked** (Tải tiện ích đã giải nén), chọn thư mục `clacky-keys`.
-4. Mở một trang web bất kỳ rồi gõ.
+4. Tắt bản từ cửa hàng nếu đã cài, để mỗi phím chỉ kêu một lần.
 
 Thanh địa chỉ, trang tab mới và các trang `chrome://` luôn im, vì Chrome không cho tiện ích nào nghe phím ở đó.
 

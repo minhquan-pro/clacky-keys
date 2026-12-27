@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://minhquan-pro.github.io/clacky-keys/"><img src="./images/moss.jpg" alt="A moss green 3D mechanical keyboard on a sunny wooden desk" width="760"></a>
+  <a href="https://minhquan-pro.github.io/clacky-keys/"><img src="./images/moss.en.jpg" alt="A moss green 3D mechanical keyboard on a sunny wooden desk, with a typing test on the screen behind it" width="760"></a>
 </p>
 
 <p align="center"><sub><a href="./README.md">Tiếng Việt</a> · <strong>English</strong></sub></p>
@@ -38,8 +38,10 @@ Keys on screen go down and come back up with your real ones. Click **Orbit view*
 Three keyboards: a moss green 75%, a charcoal 65% and a classic beige TKL. Five scenes: sunny wooden desk, rainy night, morning café, old office and Japanese garden. Each keyboard remembers the sound and scene you gave it.
 
 <p align="center">
-  <img src="./images/charcoal.jpg" alt="A charcoal 65% keyboard by a window on a rainy night" width="410">
-  <img src="./images/beige.jpg" alt="A beige TKL keyboard in an old office" width="410">
+  <img src="./images/charcoal.en.jpg" alt="A charcoal 65% keyboard by a window on a rainy night" width="410">
+  <img src="./images/cafe.en.jpg" alt="A moss green 75% keyboard in a morning café" width="410">
+  <img src="./images/beige.en.jpg" alt="A beige TKL keyboard in an old office" width="410">
+  <img src="./images/garden.en.jpg" alt="A charcoal 65% keyboard looking out on a Japanese garden" width="410">
 </p>
 
 ### Pick from 35 sounds
@@ -95,12 +97,14 @@ Click **Customize** at the bottom of the panel:
 
 ## Install the Chrome extension
 
-The extension isn’t in the Chrome Web Store yet, so you install it by hand. You need Chrome 120 or later, or a relative such as Edge.
+Open [Clacky Keys in the Chrome Web Store](https://chromewebstore.google.com/detail/dminhdjmobfdgamkcolifjhehjkcdhhk), click **Add to Chrome**, then type on any website. You need Chrome 120 or later, or a relative such as Edge.
+
+The store has version 0.7.0, with 27 sounds. Everything described above is in version 0.10.1, which reaches the store after review. To use it now, install it by hand:
 
 1. [Download clacky-keys.zip](https://minhquan-pro.github.io/clacky-keys/clacky-keys.zip) and unzip it. Keep the folder: deleting it removes the extension.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and choose the `clacky-keys` folder.
-4. Open any website and type.
+4. Turn off the store version if you have it, so each key sounds only once.
 
 The address bar, the new tab page and `chrome://` pages stay silent, because Chrome lets no extension hear keys there.
 
