@@ -1,0 +1,1 @@
+var e=`clacky-keys`;function t(e){try{return Object(JSON.parse(e().getItem(`clacky-keys`)??`{}`))}catch{return{}}}export{t as n,e as t};
