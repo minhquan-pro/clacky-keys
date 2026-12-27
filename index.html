@@ -1,111 +1,57 @@
 <!DOCTYPE html>
-<html lang="vi" data-phim-co>
+<html lang="vi" data-phim-co data-theme="dark">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PVHR1SMWD4"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-PVHR1SMWD4');
-</script>
-<!-- /Google tag -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Clacky Keys: gõ phím nghe tiếng bàn phím cơ</title>
-<meta name="description" content="Gõ trên bàn phím của bạn, nghe ra tiếng phím cơ. Bàn phím 3D lún theo từng phím.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='4 2 56 60'%3E%3Crect x='7' y='12' width='50' height='48' rx='13' fill='%23dba21f'/%3E%3Crect x='7' y='5' width='50' height='46' rx='13' fill='%23ffcf4a'/%3E%3Crect x='13' y='8' width='38' height='35' rx='10' fill='%23ffdc78'/%3E%3Ccircle cx='24' cy='24' r='3.6' fill='%232f3a26'/%3E%3Ccircle cx='40' cy='24' r='3.6' fill='%232f3a26'/%3E%3Cpath d='M25 31q7 7 14 0' fill='none' stroke='%232f3a26' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-DA1f1JCc.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BIofeZww.css">
-  <meta name="desktop" content="./assets/desktop-BjYdvU_H.js" data-size="191815">
-  <meta name="desktop" content="./assets/three-BoRfda9h.js" data-size="551415">
+<meta name="description" content="Gõ thử tiếng bàn phím cơ ngay trên trình duyệt, so sánh hai bộ tiếng, tùy chỉnh phím và tải Clacky Keys cho Chrome.">
+<link rel="icon" type="image/png" href="./assets/32-B0BdFOQ8.png">
+<title>Clacky Keys · Gõ thử bàn phím cơ</title>
+  <script type="module" crossorigin src="./assets/index-DGN65Shn.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rhythm-CiIy69Lr.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DJZ4yGB8.css">
 </head>
 <body>
-<main id="stage">
-  <canvas id="view" role="img" data-label="view"></canvas>
-  <img id="photo" alt="" width="780" height="1040" loading="lazy" src="./keyboard.jpg">
-  <header><b translate="no">Clacky Keys</b><nav><button id="extension" class="over" popovertarget="install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4.500a2 2 0 0 1 4 0V6h4v4h1.500a2 2 0 0 1 0 4H18v5H6v-5h1.500a2 2 0 0 0 0-4H6V6h4z"/></svg><span data-t="install"></span></button><button id="language" class="over"></button></nav></header>
-  <h1 id="hello" data-t="hello">Gõ phím bất kỳ, nghe ra tiếng phím cơ</h1>
-  <div id="trial" class="hidden" hidden role="group" data-label="trial">
-    <input id="typed" type="text" data-label="trialInput" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done">
-    <button value="t15" data-t="trial15"></button><button value="t30" data-t="trial30"></button><button value="t60" data-t="trial60"></button>
-    <button value="vi" data-t="trialVi"></button><button value="en" data-t="trialEn"></button><button value="again" data-t="trialAgain"></button>
-  </div>
-  <p id="trialResult" class="hidden" role="status"></p>
-  <div id="late" role="status"><p id="lateNote" hidden><span data-t="late"></span><button id="lateOk" data-t="lateOk"></button></p></div>
-  <button id="previous" class="arrow over" data-label="previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
-  <button id="next" class="arrow over" data-label="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
-  <div id="plate">
-    <p id="name" aria-live="polite"></p>
-    <div id="dots" aria-hidden="true"><i></i><i></i><i></i></div>
-  </div>
-  <div id="cameraTools">
-    <div>
-    <button class="over" id="orbit" aria-pressed="false" data-label="orbit" data-hint="orbit" aria-describedby="orbitHint"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="4" ry="9" transform="rotate(48 12 12)"/><path d="M4 8c-3 1-3 5 1 7s13 3 16 0c2-2 0-5-5-6M16 6l-2 3 3 2"/></svg></button>
-    <button class="over" id="record" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle class="dot" cx="12" cy="12" r="4.500"/></svg><span id="recordText"></span></button>
-    <button class="over" id="scene" data-hint="scene" popovertarget="scenes" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18V6h16v12zM4 15l5-4 4 3 3-2 4 3"/></svg><span class="hidden" data-t="scene"></span><span id="sceneName"></span></button>
+<nav id="actions" aria-label="Truy cập nhanh">
+  <button id="install" aria-haspopup="dialog" aria-controls="guide">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5a3 3 0 1 1 6 0h5v5a3 3 0 1 1 0 6v5h-6a3 3 0 1 0-6 0H3v-6a3 3 0 1 0 0-6V5z"/></svg>
+    Cài tiện ích
+  </button>
+  <a href="./ban-go-3d.html" id="desktop">Vào bàn gõ 3D<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+</nav>
+<article id="desk">
+  <section id="paper" aria-labelledby="heading">
+    <div class="eyebrow"><i></i> CLACKY KEYS <span> / </span> BẢN THỬ 3D</div>
+    <h2 id="heading">Gõ thử bàn phím</h2>
+    <p>Chọn một trong <span id="count">36</span> bộ tiếng, rồi gõ vào trang giấy. Dùng <strong>So sánh A/B</strong> để nghe hai bộ cùng nhịp.</p>
+    <div id="pad">
+      <div class="bar"><label for="sample">Trang gõ thử</label><button id="clear">Xóa chữ</button></div>
+      <textarea id="sample" spellcheck="false" placeholder="Gõ vài dòng ở đây…" autocomplete="off"></textarea>
+      <div class="foot"><span id="current"></span><span id="total">0 ký tự</span></div>
     </div>
-    <div id="viewTools" role="group" data-label="orbit" hidden>
-      <button class="over" id="zoomOut" data-label="zoomOut"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
-      <button class="over" id="zoomIn" data-label="zoomIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
-      <button class="over" id="spin" data-label="spin" aria-pressed="false">360°</button>
-      <button class="over" id="resetView" data-label="resetView"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1.6 7M4 4v6h6"/></svg></button>
-    </div>
-  </div>
-  <p id="orbitHint" role="status" hidden data-t="orbitHint"></p>
-  <div id="take" hidden><b id="takeCount" aria-hidden="true"></b><span id="takeText" role="status"></span></div>
-  <div id="load" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-label="loading"><div id="kit" aria-hidden="true"></div><p><span id="loadText"></span><b id="percent" aria-hidden="true">0%</b></p></div>
-</main>
-<section id="bar" data-label="controls">
-  <div id="voice">
-    <button id="power" aria-pressed="false" aria-keyshortcuts="Alt+M">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5z"/><path class="live" d="M15.5 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="mute" d="m16 10 4 4m0-4-4 4"/></svg>
-      <span><span id="powerText">Bật tiếng</span><small id="powerKeys" aria-hidden="true"></small></span>
-    </button>
-    <input id="level" type="range" min="0" max="1" step=".05" data-label="level" data-hint="level">
-  </div>
-  <button id="sound" popovertarget="sounds" aria-expanded="false"><i class="chip" id="soundChip"></i><span class="hidden" data-t="sound"></span><span id="soundName" translate="no"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 14 5-5 5 5"/></svg></button>
-  <button id="more" popovertarget="tune" aria-expanded="false" data-label="tune" data-hint="tune"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h9M18 8h2M4 16h2M11 16h9"/><circle cx="15.500" cy="8" r="2.500"/><circle cx="8.500" cy="16" r="2.500"/></svg></button>
-  <p id="status" role="status"></p>
+    <label id="sitePicker">Mô phỏng trang <select id="domain"><option>docs.google.com</option><option>mail.google.com</option><option>www.notion.so</option><option>meet.google.com</option></select></label>
+    <p id="detail" role="status">Cài đặt chỉ áp dụng cho bản thử trên máy này. Nội dung bạn gõ không được lưu.</p>
+  </section>
+  <div id="device" aria-label="Bảng điều khiển Clacky Keys" role="region"></div>
+</article>
+<div id="everywhere" hidden><input id="all" type="checkbox" role="switch"><label id="allText" for="all"></label></div>
+<section id="here" hidden>
+  <label class="row"><span><b id="hereText"></b><small id="host"></small></span><input id="site" type="checkbox" role="switch" disabled></label>
+  <label class="row"><span><b id="meterText"></b><small id="meterHint"></small></span><input id="meter" type="checkbox" role="switch"></label>
 </section>
-<section id="phone"><p data-t="phone"></p><button id="copy" data-t="copy"></button></section>
-<div id="sounds" popover><div id="soundList" role="radiogroup" data-label="sound"></div></div>
-<div id="tune" popover>
-  <h2 data-t="room">Độ vang</h2>
-  <div id="rooms" role="radiogroup" data-label="room"></div>
-  <button id="soft" aria-pressed="false"><span><b data-t="gentle"></b><small data-t="gentleHint"></small></span><i aria-hidden="true"></i></button>
-</div>
-<div id="scenes" popover role="radiogroup" data-label="scene"></div>
-<div id="clip" popover role="dialog" aria-labelledby="clipTitle">
-  <button class="close" popovertarget="clip" popovertargetaction="hide" data-label="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
-  <h2 id="clipTitle" data-t="clipTitle"></h2>
-  <video id="clipVideo" controls playsinline></video>
-  <div><a id="clipSave" class="main"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-4.500 5 5 5-5M5 20h14"/></svg><span data-t="clipSave"></span></a><button id="clipAgain" data-t="clipAgain"></button></div>
-  <p class="small" data-t="clipHint"></p>
-</div>
-<div id="install" popover role="dialog" aria-labelledby="installTitle">
-  <button id="close" class="close" popovertarget="install" popovertargetaction="hide" data-label="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
-  <div>
-    <h2 id="installTitle" data-t="installTitle"></h2>
-    <p data-t="installWhy"></p>
-    <a id="store" class="main" href="https://chromewebstore.google.com/detail/dminhdjmobfdgamkcolifjhehjkcdhhk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-t="store"></span></a>
-    <p class="small" data-t="browsers"></p>
-    <p class="small" data-t="installNote"></p>
-    <details id="byHand">
-      <summary data-t="stepsTitle"></summary>
-      <p class="small" data-t="stepsWhy"></p>
-      <a id="download" href="./clacky-keys.zip" download data-t="download"></a>
-      <ol>
-        <li data-t="stepUnzip"></li>
-        <li><span data-t="stepOpen"></span> <span class="address"><code translate="no">chrome://extensions</code><button id="address" data-t="copyAddress"></button></span></li>
-        <li data-t="stepMode"></li>
-        <li data-t="stepLoad"></li>
-      </ol>
-    </details>
-    <p class="small"><a href="./privacy.html" data-t="about"></a></p>
-  </div>
-  <img id="panelPicture" src="./extension.jpg" data-alt="installPicture" alt="" width="760" height="1184" loading="lazy">
-</div>
+<dialog id="guide" aria-labelledby="guideTitle">
+  <form method="dialog"><button aria-label="Đóng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></form>
+  <h2 id="guideTitle">Cài Clacky Keys</h2>
+  <p>Dùng tiếng phím cơ trên các trang bạn chọn trong Chrome trên máy tính.</p>
+  <a id="download" href="./go-thu/clacky-keys.zip" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>Tải clacky-keys.zip</a>
+  <ol>
+    <li>Giải nén tệp vừa tải và giữ thư mục <b>clacky-keys</b> trên máy.</li>
+    <li>Mở tab mới và dán địa chỉ này vào thanh địa chỉ.
+      <div><code>chrome://extensions</code><button id="copy" aria-live="polite">Sao chép</button></div>
+    </li>
+    <li>Bật <b>Chế độ dành cho nhà phát triển</b> ở góc trên bên phải.</li>
+    <li>Chọn <b>Tải tiện ích đã giải nén</b> và mở thư mục <b>clacky-keys</b> chứa tệp manifest.json.</li>
+  </ol>
+  <a href="./privacy.html" id="privacy">Quyền riêng tư</a>
+</dialog>
 </body>
 </html>
