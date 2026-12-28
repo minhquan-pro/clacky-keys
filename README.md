@@ -103,12 +103,17 @@ Bấm **Tùy chỉnh** ở cuối bảng:
 
 Mở [Clacky Keys trên Chrome Web Store](https://chromewebstore.google.com/detail/dminhdjmobfdgamkcolifjhehjkcdhhk), bấm **Thêm vào Chrome**, rồi gõ ở một trang web bất kỳ. Cần Chrome 120 trở lên, hoặc trình duyệt cùng họ như Edge.
 
-Bản trên cửa hàng đang là 0.7.0, có 27 tiếng. Những gì kể ở trên thuộc bản 0.10.1, sẽ lên cửa hàng sau khi được duyệt. Muốn dùng ngay thì cài tay:
+Bản trên cửa hàng có đủ mọi thứ kể ở trên. Ai cài từ trước thì Chrome tự cập nhật.
+
+<details>
+<summary>Cài tay, không qua cửa hàng</summary>
 
 1. [Tải clacky-keys.zip](https://minhquan-pro.github.io/clacky-keys/clacky-keys.zip) rồi giải nén. Giữ lại thư mục này, xóa đi là mất tiện ích.
 2. Mở `chrome://extensions`, bật **Developer mode** (Chế độ dành cho nhà phát triển).
 3. Bấm **Load unpacked** (Tải tiện ích đã giải nén), chọn thư mục `clacky-keys`.
 4. Tắt bản từ cửa hàng nếu đã cài, để mỗi phím chỉ kêu một lần.
+
+</details>
 
 Thanh địa chỉ, trang tab mới và các trang `chrome://` luôn im, vì Chrome không cho tiện ích nào nghe phím ở đó.
 

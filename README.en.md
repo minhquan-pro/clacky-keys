@@ -20,9 +20,9 @@ Open [the page](https://minhquan-pro.github.io/clacky-keys/) on a computer and p
 ## Watch the video
 
 <p align="center">
-  <a href="https://youtu.be/PLvlPkjd0Io"><img src="./images/video.en.jpg" alt="Click to watch the Clacky Keys video on YouTube" width="640"></a>
+  <a href="https://youtu.be/pL2yrVe-W5o"><img src="./images/video.en.jpg" alt="Click to watch the Clacky Keys video on YouTube" width="640"></a>
   <br>
-  <sub>45 seconds with sound, on YouTube. On-screen text is in Vietnamese.</sub>
+  <sub>45 seconds with sound, on YouTube.</sub>
 </p>
 
 ## What you get
@@ -103,12 +103,17 @@ Click **Customize** at the bottom of the panel:
 
 Open [Clacky Keys in the Chrome Web Store](https://chromewebstore.google.com/detail/dminhdjmobfdgamkcolifjhehjkcdhhk), click **Add to Chrome**, then type on any website. You need Chrome 120 or later, or a relative such as Edge.
 
-The store has version 0.7.0, with 27 sounds. Everything described above is in version 0.10.1, which reaches the store after review. To use it now, install it by hand:
+The store version has everything described above. If you already have it, Chrome updates it for you.
+
+<details>
+<summary>Install by hand, without the store</summary>
 
 1. [Download clacky-keys.zip](https://minhquan-pro.github.io/clacky-keys/clacky-keys.zip) and unzip it. Keep the folder: deleting it removes the extension.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and choose the `clacky-keys` folder.
 4. Turn off the store version if you have it, so each key sounds only once.
+
+</details>
 
 The address bar, the new tab page and `chrome://` pages stay silent, because Chrome lets no extension hear keys there.
 
