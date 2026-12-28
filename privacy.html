@@ -7,78 +7,151 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Quyền riêng tư / Privacy: Clacky Keys</title>
 <meta name="description" content="Clacky Keys làm gì với phím bạn gõ. What Clacky Keys does with your keystrokes.">
-  <link rel="stylesheet" crossorigin href="./assets/privacy-D4a8rUgu.css">
+<script>
+/* Ngôn ngữ: theo đuôi địa chỉ (#vi, #en), rồi tới lựa chọn đã lưu ở trang bàn phím, rồi tới trình duyệt. Bấm đổi thì chữ đổi tại chỗ, và trang bàn phím cũng đổi theo. */
+(() => {
+  const KEY = 'clacky-keys', TITLES = { vi: 'Quyền riêng tư: Clacky Keys', en: 'Privacy policy: Clacky Keys' }, root = document.documentElement;
+  const read = () => { try { return Object(JSON.parse(localStorage.getItem(KEY) ?? '{}')); } catch { return {}; } };
+  const known = language => Object.hasOwn(TITLES, language) ? language : '';
+  const mark = () => { for (const link of document.querySelectorAll('#languages a')) link.ariaCurrent = String(link.lang === root.lang); };
+  const show = language => { root.lang = language; document.title = TITLES[language]; mark(); };
+  show(known(location.hash.slice(1)) || known(read().language) || (navigator.languages.some(l => /^vi\b/i.test(l)) ? 'vi' : 'en'));
+  addEventListener('DOMContentLoaded', () => show(root.lang));
+  addEventListener('hashchange', () => { if (known(location.hash.slice(1))) show(location.hash.slice(1)); });
+  addEventListener('click', event => {
+    const link = event.target.closest('#languages a');
+    if (!link) return;
+    event.preventDefault(); show(link.lang); history.replaceState(null, '', '#' + link.lang);
+    try { localStorage.setItem(KEY, JSON.stringify({ ...read(), language: link.lang })); } catch { /* không lưu được thì chỉ đổi trang này */ }
+  });
+})();
+</script>
+<noscript><style>.vi,.en{display:block!important}</style></noscript>
+  <link rel="stylesheet" crossorigin href="./assets/privacy-D5s4jTn4.css">
 </head>
 <body>
+<svg width="0" height="0" class="sprite" aria-hidden="true"><symbol id="awake" viewBox="0 0 48 50"><rect class="side" x="3" y="14" width="42" height="35" rx="14"/><path class="fur" d="M7 22 8 5q.4-3 3-1.300L22 13zM41 22 40 5q-.4-3-3-1.300L26 13z"/><path class="in" d="M10.500 15 11 8l6 5zM37.500 15 37 8l-6 5z"/><rect class="fur" x="3" y="10" width="42" height="33" rx="14"/><path class="shine" d="M10 19q2-5.500 8-5.500h5q1.500 1.500 0 3-8 0-10.500 4-2 1-2.500-1.500z"/><circle class="blush" cx="10.500" cy="30" r="3"/><circle class="blush" cx="37.500" cy="30" r="3"/><path class="dot" d="M22.300 29h3.400L24 31z"/><path class="whisker" d="M20 32.500q2 2 4 0 2 2 4 0M4 28l5 .8M4 33l5-.6M44 28l-5 .8M44 33l-5-.6"/><circle class="dot" cx="15.500" cy="24" r="3"/><circle class="dot" cx="32.500" cy="24" r="3"/><circle class="glint" cx="16.500" cy="23" r="1"/><circle class="glint" cx="33.500" cy="23" r="1"/></symbol><symbol id="asleep" viewBox="0 0 48 50"><rect class="side" x="3" y="14" width="42" height="35" rx="14"/><path class="fur" d="M7 22 8 5q.4-3 3-1.300L22 13zM41 22 40 5q-.4-3-3-1.300L26 13z"/><path class="in" d="M10.500 15 11 8l6 5zM37.500 15 37 8l-6 5z"/><rect class="fur" x="3" y="10" width="42" height="33" rx="14"/><path class="shine" d="M10 19q2-5.500 8-5.500h5q1.500 1.500 0 3-8 0-10.500 4-2 1-2.500-1.500z"/><circle class="blush" cx="10.500" cy="30" r="3"/><circle class="blush" cx="37.500" cy="30" r="3"/><path class="dot" d="M22.300 29h3.400L24 31z"/><path class="whisker" d="M20 32.500q2 2 4 0 2 2 4 0M4 28l5 .8M4 33l5-.6M44 28l-5 .8M44 33l-5-.6"/><path class="whisker" d="M12.500 24q3 2.600 6 0M29.500 24q3 2.600 6 0"/></symbol></svg>
+<header>
+<nav><a class="home" href="./" translate="no">Clacky Keys</a><div id="languages"><a id="vi" href="#vi" lang="vi">Tiếng Việt</a><a id="en" href="#en" lang="en">English</a></div></nav>
+<svg class="land" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true"><path class="far" d="M0 74Q190 6 430 52T860 34Q1050 4 1200 46V150H0z"/><path class="near" d="M0 116Q300 62 620 96T1200 70V150H0z"/></svg>
+<svg class="sun" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50"/></svg>
+<div class="hero">
+<div>
+<h1><span class="vi" lang="vi">Chính sách quyền riêng tư</span><span class="en" lang="en">Privacy policy</span></h1>
+<p class="vi lead" lang="vi">Chữ bạn gõ là của bạn. Clacky Keys không lưu và không gửi chữ nào ra khỏi máy.</p>
+<p class="en lead" lang="en">What you type is yours. Clacky Keys never stores it and never sends it off your device.</p>
+<p class="vi" lang="vi">Tiện ích Chrome không có tài khoản, quảng cáo hay công cụ theo dõi, và không gửi gì về bạn đi đâu. Trang web bàn phím 3D thì có đếm lượt xem, bằng Google Analytics và Vercel Web Analytics.</p>
+<p class="en" lang="en">The Chrome extension has no accounts, ads or trackers, and sends nothing about you anywhere. The 3D keyboard website does count visits, with Google Analytics and Vercel Web Analytics.</p>
+</div>
+<svg class="guard" viewBox="0 0 220 220" aria-hidden="true"><ellipse class="shade" cx="108" cy="206" rx="86" ry="9"/><use href="#awake" x="16" y="8" width="188" height="196"/><g transform="translate(118 122)"><path class="shackle" d="M16 38V24a20 20 0 0 1 40 0v14"/><rect class="lockside" x="2" y="36" width="68" height="54" rx="15"/><rect class="lock" x="2" y="32" width="68" height="50" rx="15"/><circle class="ink" cx="36" cy="53" r="6"/><path class="keyhole" d="M36 55v11"/></g></svg>
+</div>
+</header>
 <main>
-<nav><a href="./" translate="no">Clacky Keys</a><a href="#en" lang="en">English</a></nav>
-
-<section id="vi">
-<h1>Quyền riêng tư của Clacky Keys</h1>
-<p class="short">Clacky Keys không lưu chữ bạn gõ và không gửi chữ nào ra khỏi máy. Tiện ích Chrome không gửi gì về bạn đi đâu, không có tài khoản, quảng cáo hay công cụ theo dõi. Trang web bàn phím 3D dùng Google Analytics và Vercel Web Analytics để đếm lượt xem.</p>
-
-<h2>Tiện ích Chrome xử lý những gì</h2>
-<ul>
-<li><b>Phím bạn gõ.</b> Tiện ích nhận sự kiện bàn phím trên trang web để phát tiếng. Ngay trong trang, nó đổi phím thành nhóm phím (phím chữ theo hàng, Space, Enter, Backspace…) và nhấn hay thả. Chỉ hai thông tin đó được chuyển tới phần phát tiếng, và không được lưu lại. Nếu bạn bật Tiếng lệch trái phải, nó chuyển thêm một thông tin: phím nằm bên trái, ở giữa hay bên phải.</li>
-<li><b>Ô mật khẩu.</b> Tiện ích xem ô đang gõ có phải ô mật khẩu không, để im lặng ở đó. Nó không đọc nội dung ô nào.</li>
-<li><b>Tốc độ gõ, chỉ khi bạn bật.</b> Mục này tắt sẵn. Khi bật, tiện ích xem từ bạn vừa gõ có đúng chính tả không để tính số từ đúng mỗi phút. Nó so với quy tắc tiếng Việt và danh sách từ tiếng Anh có sẵn trong tiện ích, ngay trong trang, rồi quên. Chữ không được lưu hay gửi đi đâu, và ô mật khẩu không được tính.</li>
-<li><b>Nhịp gõ, chỉ khi bạn bật.</b> Mục này cũng tắt sẵn. Khi bật, tiện ích lưu ba con số cho mỗi ngày trên máy bạn: số chữ gõ đúng, thời gian gõ và tốc độ nhanh nhất. Từ cũng được chấm ngay trong trang như trên. Nó không lưu chữ, không lưu bạn gõ ở trang nào, chỉ giữ bảy ngày gần nhất, và bạn xóa được bất cứ lúc nào.</li>
-<li><b>Địa chỉ trang.</b> Tiện ích so địa chỉ các trang đang mở với danh sách bạn đã bật, tắt hoặc chọn, và xem có tab họp Google Meet hay Zoom nào đang mở không để tự im. Nó không ghi lại lịch sử duyệt web.</li>
-</ul>
-
-<h2>Những gì được lưu trong máy</h2>
-<p>Tiếng bạn chọn, tiếng yêu thích, âm lượng, tiếng và độ to riêng của từng nhóm phím, giao diện sáng hay tối, các công tắc, giờ hết tạm im, và nhịp gõ nếu bạn bật. Tiện ích cũng lưu tên những trang bạn tự tắt tiếng, tự chọn để kêu, đặt tiếng riêng, hoặc bật lại lúc họp. Tiện ích lưu chúng trong bộ nhớ của Chrome trên máy bạn, không đồng bộ đi đâu. Gỡ tiện ích là mất hết.</p>
-
-<h2>Chia sẻ dữ liệu</h2>
-<p>Tiện ích không gửi, bán hay chia sẻ dữ liệu nào cho ai. Mục Chép cài đặt chỉ đưa lựa chọn của bạn vào bộ nhớ tạm hoặc một tệp trên máy khi bạn bấm, không kèm tên trang nào và không kèm nhịp gõ. Mọi tiếng phím nằm sẵn trong tiện ích nên nó không cần kết nối mạng.</p>
-<p>Việc dùng thông tin nhận được từ các API của Chrome tuân theo Chính sách dữ liệu người dùng của Chrome Web Store, gồm cả yêu cầu Sử dụng có giới hạn (Limited Use).</p>
-
-<h2>Trang web bàn phím 3D</h2>
-<p>Trang này nhớ lựa chọn của bạn trong trình duyệt và không gửi đi phím bạn gõ. Khi bạn bấm nút Quay, trang chỉ quay hình bàn phím 3D và tiếng phím, không dùng camera hay micro; đoạn phim nằm trên máy bạn. Trang đặt trên Vercel; như mọi nơi đặt trang web, Vercel có thể ghi lại địa chỉ IP của người truy cập, theo <a href="https://vercel.com/legal/privacy-notice">chính sách của Vercel</a>. Địa chỉ cũ trên GitHub Pages chỉ còn chuyển bạn sang đây.</p>
-<p>Trang dùng Google Analytics để biết có bao nhiêu người xem và họ dùng loại máy nào. Google đặt cookie trong trình duyệt của bạn và nhận địa chỉ trang, trang bạn vừa từ đó tới, đường link bạn bấm, loại máy, trình duyệt, ngôn ngữ và địa chỉ IP để đoán khu vực. Phím và chữ bạn gõ không được gửi cho Google. Xem thêm <a href="https://policies.google.com/technologies/partner-sites">cách Google dùng dữ liệu này</a>, hoặc chặn bằng <a href="https://tools.google.com/dlpage/gaoptout">tiện ích tắt Google Analytics</a>.</p>
-<p>Trang cũng dùng Vercel Web Analytics để đếm lượt xem. Công cụ này không dùng cookie của bên thứ ba. Nó ghi địa chỉ trang, trang bạn vừa từ đó tới, khu vực, loại máy và trình duyệt; để biết các lượt xem có phải của cùng một người không, nó dùng một mã tính từ yêu cầu gửi tới và bỏ mã đó sau 24 giờ. Phím và chữ bạn gõ không được gửi cho Vercel. Xem thêm <a href="https://vercel.com/docs/analytics/privacy-policy">cách Vercel xử lý dữ liệu này</a>.</p>
-<p>Tiện ích Clacky Keys và trang quyền riêng tư này không dùng công cụ nào trong hai công cụ trên.</p>
-
-<h2>Nguồn tiếng</h2>
-<p>Phần lớn là bản thu từ bàn phím thật, đã cắt và cân độ to. MX Red, MX Blue ABS, Crystal Purple và Topre Purple: Keyboard sounds from <a href="https://mechvibes.com">Mechvibes</a>, © Hai Nguyen, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Leobog Reaper, NuPhy Raspberry và Silent Pink: <a href="https://buttons.joshwcomeau.com">Josh Comeau</a>, MIT. ThinkPad X220, Gateron Black, Razer Yellow, Alps Orange và Box Jade do người dùng Freesound tặng cho cộng đồng (CC0): <a href="https://freesound.org/s/401801/">FlashTrauma</a>, <a href="https://freesound.org/s/643559/">el_boss</a>, <a href="https://freesound.org/s/878280/">loganzsound</a>, <a href="https://freesound.org/s/680714/">robni7</a>. Các bản thu CC0 khác trên Freesound gồm Rainy 75 (<a href="https://freesound.org/s/815614/">Techrul</a>), Keychron (<a href="https://freesound.org/s/721247/">uncouthtangents</a>), Gateron Red (<a href="https://freesound.org/s/583085/">IRF1010N</a>), HHKB Topre 45g (<a href="https://freesound.org/s/546033/">grcekh</a>), WhiteFox Hako Violet (<a href="https://freesound.org/s/546167/">grcekh</a>), và Keychron K10 trong tiện ích (<a href="https://freesound.org/s/789628/">Sadiquecat</a>). Các switch khác do Thomas Lai thu cho <a href="https://github.com/tplai/kbsim">kbsim</a>, MIT; một số tiếng pha từ các bản thu đó. Bubble, Raindrop, Marimba, Kalimba tạo bằng code. Chi tiết ở <a href="./licenses/sounds.txt">giấy phép các bản thu</a>.</p>
-
-<h2>Khi có thay đổi, hoặc bạn muốn hỏi</h2>
-<p>Nếu cách xử lý dữ liệu thay đổi, trang này sẽ được sửa trước khi bản mới phát hành. Câu hỏi xin gửi ở <a href="https://github.com/minhquan-pro/clacky-keys/issues">trang góp ý trên GitHub</a>.</p>
-<p class="date">Cập nhật ngày 27 tháng 12, 2026</p>
+<section>
+<h2><span class="vi" lang="vi">Một phím bấm đi đâu?</span><span class="en" lang="en">Where does a key press go?</span></h2>
+<ol class="path">
+<li><div class="pic"><svg viewBox="0 0 240 150" aria-hidden="true"><path class="tick" d="M66 40 54 30M174 40l12-10M120 22V8"/><rect class="capside" x="76" y="44" width="88" height="84" rx="20"/><rect class="captop" x="76" y="38" width="88" height="76" rx="20"/><rect class="dish" x="88" y="45" width="64" height="56" rx="14"/><text x="120" y="86" text-anchor="middle">K</text></svg></div><h3><span class="vi" lang="vi">Bạn gõ một phím</span><span class="en" lang="en">You press a key</span></h3>
+<p class="vi" lang="vi">Tiện ích nhận ra có phím vừa nhấn, ngay trong trang web đang mở.</p>
+<p class="en" lang="en">The extension notices a key press, right inside the page you have open.</p></li>
+<li><div class="pic"><svg viewBox="0 0 240 150" aria-hidden="true"><rect class="case" x="6" y="22" width="228" height="86" rx="14"/><rect class="cap" x="17" y="34" width="16" height="17" rx="4.500"/><rect class="cap" x="36" y="34" width="16" height="17" rx="4.500"/><rect class="cap" x="55" y="34" width="16" height="17" rx="4.500"/><rect class="cap" x="74" y="34" width="16" height="17" rx="4.500"/><rect class="cap" x="93" y="34" width="16" height="17" rx="4.500"/><rect class="cap" x="112" y="34" width="16" height="17" rx="4.500"/><rect class="cap" x="131" y="34" width="16" height="17" rx="4.500"/><rect class="cap" x="150" y="34" width="16" height="17" rx="4.500"/><rect class="cap" x="169" y="34" width="16" height="17" rx="4.500"/><rect class="cap" x="188" y="34" width="16" height="17" rx="4.500"/><rect class="cap" x="207" y="34" width="16" height="17" rx="4.500"/><rect class="hit" x="22" y="55" width="16" height="17" rx="4.500"/><rect class="hit" x="41" y="55" width="16" height="17" rx="4.500"/><rect class="hit" x="60" y="55" width="16" height="17" rx="4.500"/><rect class="hit" x="79" y="55" width="16" height="17" rx="4.500"/><rect class="hit" x="98" y="55" width="16" height="17" rx="4.500"/><rect class="hit" x="117" y="55" width="16" height="17" rx="4.500"/><rect class="hit" x="136" y="55" width="16" height="17" rx="4.500"/><rect class="hit" x="155" y="55" width="16" height="17" rx="4.500"/><rect class="hit" x="174" y="55" width="16" height="17" rx="4.500"/><rect class="hit" x="193" y="55" width="16" height="17" rx="4.500"/><rect class="cap" x="32" y="76" width="16" height="17" rx="4.500"/><rect class="cap" x="51" y="76" width="16" height="17" rx="4.500"/><rect class="cap" x="70" y="76" width="16" height="17" rx="4.500"/><rect class="cap" x="89" y="76" width="16" height="17" rx="4.500"/><rect class="cap" x="108" y="76" width="16" height="17" rx="4.500"/><rect class="cap" x="127" y="76" width="16" height="17" rx="4.500"/><rect class="cap" x="146" y="76" width="16" height="17" rx="4.500"/><rect class="cap" x="165" y="76" width="16" height="17" rx="4.500"/></svg><div class="chips"><b><span class="vi" lang="vi">hàng giữa</span><span class="en" lang="en">middle row</span></b><b><span class="vi" lang="vi">vừa nhấn</span><span class="en" lang="en">pressed</span></b></div></div><h3><span class="vi" lang="vi">Chữ được bỏ đi</span><span class="en" lang="en">The letter is dropped</span></h3>
+<p class="vi" lang="vi">Phím chỉ còn là nhóm phím (phím chữ theo hàng, Space, Enter, Backspace…) và nhấn hay thả. Hai thông tin này được chuyển tới phần phát tiếng.</p>
+<p class="en" lang="en">A key becomes just its group (letter keys by row, Space, Enter, Backspace and so on) and whether it went down or up. Those two facts go to the part that plays sound.</p></li>
+<li><div class="pic"><svg viewBox="0 0 240 150" aria-hidden="true"><use href="#awake" x="78" y="28" width="84" height="87.500"/><path class="wave" d="M58 56q-10 18 0 36M42 46q-17 28 0 56M182 56q10 18 0 36M198 46q17 28 0 56"/></svg></div><h3><span class="vi" lang="vi">Máy bạn phát tiếng</span><span class="en" lang="en">Your computer plays a sound</span></h3>
+<p class="vi" lang="vi">Mọi tiếng nằm sẵn trong tiện ích nên không cần mạng. Phát xong là thôi, phím vừa gõ không được lưu lại.</p>
+<p class="en" lang="en">All sounds ship inside the extension, so it needs no network connection. The key you pressed is not stored.</p></li>
+</ol>
+<p class="vi note" lang="vi">Nếu bạn bật <b>Tiếng lệch trái phải</b>, có thêm một thông tin đi cùng: phím nằm bên trái, ở giữa hay bên phải.</p>
+<p class="en note" lang="en">If you turn on <b>Left and right sound</b>, one more fact goes along: whether the key is on the left, in the middle or on the right.</p>
 </section>
 
-<section id="en" lang="en">
-<h1>Clacky Keys privacy policy</h1>
-<p class="short">Clacky Keys does not store what you type and never sends it off your device. The Chrome extension sends nothing about you anywhere and has no accounts, ads or trackers. The 3D keyboard website uses Google Analytics and Vercel Web Analytics to count visits.</p>
-
-<h2>What the Chrome extension handles</h2>
-<ul>
-<li><b>Keystrokes.</b> The extension receives keyboard events on web pages so it can play a sound. Inside the page, it turns each key into a key group (letter keys by row, Space, Enter, Backspace and so on) and whether it went down or up. Only those two facts reach the part that plays sound, and they are not stored. If you turn on Left and right sound, one more fact goes along: whether the key is on the left, in the middle or on the right.</li>
-<li><b>Password fields.</b> The extension checks whether the field you are typing in is a password field, so it can stay silent there. It does not read the contents of any field.</li>
-<li><b>Typing speed, only if you turn it on.</b> This is off by default. When on, the extension checks whether the word you just typed is spelled correctly, to work out correct words per minute. It compares the word with Vietnamese spelling rules and an English word list built into the extension, inside the page, then forgets it. The word is not stored or sent anywhere, and password fields are not counted.</li>
-<li><b>Typing stats, only if you turn them on.</b> These are off by default too. When on, the extension keeps three numbers per day on your device: letters typed correctly, time spent typing and fastest speed. Words are checked inside the page in the same way. It does not keep the letters or which sites you typed on, it keeps only the last seven days, and you can erase them at any time.</li>
-<li><b>Page addresses.</b> The extension compares the addresses of open pages with the sites you turned on, turned off or picked, and checks whether a Google Meet or Zoom call is open so it can stay quiet. It does not record your browsing history.</li>
+<section>
+<h2><span class="vi" lang="vi">Tiện ích còn xem những gì?</span><span class="en" lang="en">What else does the extension look at?</span></h2>
+<ul class="looks">
+<li><div class="pic"><svg viewBox="0 0 160 104" aria-hidden="true"><rect class="field" x="10" y="54" width="140" height="36" rx="11"/><g class="ink"><circle cx="30" cy="72" r="4.500"/><circle cx="46" cy="72" r="4.500"/><circle cx="62" cy="72" r="4.500"/><circle cx="78" cy="72" r="4.500"/><circle cx="94" cy="72" r="4.500"/></g><use href="#asleep" x="102" y="14" width="40" height="41.700"/><path class="snore" d="M78 34h9l-9 10h9M92 16h7l-7 8h7"/></svg></div><div><h3><span class="vi" lang="vi">Ô mật khẩu</span><span class="en" lang="en">Password fields</span></h3>
+<p class="vi" lang="vi">Tiện ích xem ô đang gõ có phải ô mật khẩu không, để im lặng ở đó. Nó không đọc nội dung ô nào.</p>
+<p class="en" lang="en">It checks whether the field you are typing in is a password field, so it can stay silent there. It does not read the contents of any field.</p></div></li>
+<li><div class="pic"><svg viewBox="0 0 160 104" aria-hidden="true"><path class="capside" d="M24 14h34q8 0 8 8v12H16V22q0-8 8-8z"/><rect class="field" x="10" y="28" width="140" height="64" rx="11"/><rect class="line" x="24" y="44" width="58" height="7" rx="3.500"/><rect class="on" x="106" y="39" width="32" height="18" rx="9"/><circle class="knob" cx="129" cy="48" r="6.500"/><rect class="line" x="24" y="69" width="44" height="7" rx="3.500"/><rect class="offswitch" x="106" y="64" width="32" height="18" rx="9"/><circle class="knob" cx="115" cy="73" r="6.500"/></svg></div><div><h3><span class="vi" lang="vi">Địa chỉ trang</span><span class="en" lang="en">Page addresses</span></h3>
+<p class="vi" lang="vi">Tiện ích so địa chỉ các trang đang mở với danh sách bạn đã bật, tắt hoặc chọn, và xem có tab họp Google Meet hay Zoom nào không để tự im. Nó không ghi lại lịch sử duyệt web.</p>
+<p class="en" lang="en">It compares the addresses of open pages with the sites you turned on, turned off or picked, and checks whether a Google Meet or Zoom call is open so it can stay quiet. It does not record your browsing history.</p></div></li>
+<li><div class="pic"><svg viewBox="0 0 160 104" aria-hidden="true"><path class="arc" d="M34 82a46 46 0 0 1 92 0"/><path class="arc fast" d="M34 82a46 46 0 0 1 69-39.800"/><path class="needle" d="M80 82 98 50"/><circle class="ink" cx="80" cy="82" r="7"/></svg></div><div><h3><span class="vi" lang="vi">Tốc độ gõ</span><span class="en" lang="en">Typing speed</span> <em><span class="vi" lang="vi">tắt sẵn</span><span class="en" lang="en">off by default</span></em></h3>
+<p class="vi" lang="vi">Khi bạn bật, tiện ích xem từ vừa gõ có đúng chính tả không để tính số từ đúng mỗi phút. Nó so với quy tắc tiếng Việt và danh sách từ tiếng Anh có sẵn, ngay trong trang, rồi quên. Chữ không được lưu hay gửi đi đâu, và ô mật khẩu không được tính.</p>
+<p class="en" lang="en">When you turn it on, the extension checks whether the word you just typed is spelled correctly, to work out correct words per minute. It compares the word with built-in Vietnamese spelling rules and an English word list, inside the page, then forgets it. The word is not stored or sent anywhere, and password fields are not counted.</p></div></li>
+<li><div class="pic"><svg viewBox="0 0 160 104" aria-hidden="true"><rect class="bar" x="17.0" y="62" width="13" height="26" rx="5"/><rect class="bar" x="35.5" y="44" width="13" height="44" rx="5"/><rect class="bar" x="54.0" y="54" width="13" height="34" rx="5"/><rect class="bar" x="72.5" y="30" width="13" height="58" rx="5"/><rect class="bar" x="91.0" y="68" width="13" height="20" rx="5"/><rect class="bar" x="109.5" y="38" width="13" height="50" rx="5"/><rect class="hit" x="128.0" y="20" width="13" height="68" rx="5"/><path class="ground" d="M12 93h136"/></svg></div><div><h3><span class="vi" lang="vi">Nhịp gõ</span><span class="en" lang="en">Typing stats</span> <em><span class="vi" lang="vi">tắt sẵn</span><span class="en" lang="en">off by default</span></em></h3>
+<p class="vi" lang="vi">Khi bạn bật, tiện ích lưu trên máy bạn ba con số cho mỗi ngày: số chữ gõ đúng, thời gian gõ và tốc độ nhanh nhất. Nó không lưu chữ, không lưu bạn gõ ở trang nào, chỉ giữ bảy ngày gần nhất, và bạn xóa được bất cứ lúc nào.</p>
+<p class="en" lang="en">When you turn them on, the extension keeps three numbers per day on your device: letters typed correctly, time spent typing and fastest speed. It does not keep the letters or which sites you typed on, it keeps only the last seven days, and you can erase them at any time.</p></div></li>
 </ul>
+</section>
 
-<h2>What is stored on your device</h2>
-<p>The sound you picked, your favorite sounds, the volume, the sound and level of each key group, light or dark theme, your switches, when a snooze ends, and typing stats if you turned them on. The extension also keeps the names of sites you muted, picked to play on, gave their own sound, or turned back on during a meeting. These are kept in Chrome's local storage on your device and are not synced. Removing the extension deletes them.</p>
+<section class="kept">
+<div>
+<h2><span class="vi" lang="vi">Trên máy bạn có lưu gì?</span><span class="en" lang="en">What is kept on your device?</span></h2>
+<div class="lists">
+<div><h3><span class="vi" lang="vi">Có lưu</span><span class="en" lang="en">Kept</span></h3><ul class="yes">
+<li><span class="vi" lang="vi">Lựa chọn của bạn: tiếng đang dùng, tiếng yêu thích, âm lượng, tiếng và độ to riêng của từng nhóm phím, giao diện sáng hay tối, các công tắc, giờ hết tạm im</span><span class="en" lang="en">Your choices: the sound you picked, favorite sounds, volume, the sound and level of each key group, light or dark theme, your switches, when a snooze ends</span></li>
+<li><span class="vi" lang="vi">Tên những trang bạn tự tắt tiếng, tự chọn để kêu, đặt tiếng riêng, hoặc bật lại lúc họp</span><span class="en" lang="en">Names of sites you muted, picked to play on, gave their own sound, or turned back on during a meeting</span></li>
+<li><span class="vi" lang="vi">Nhịp gõ của bảy ngày gần nhất, nếu bạn bật</span><span class="en" lang="en">Typing stats for the last seven days, if you turned them on</span></li>
+</ul></div>
+<div><h3><span class="vi" lang="vi">Không lưu</span><span class="en" lang="en">Never kept</span></h3><ul class="no">
+<li><span class="vi" lang="vi">Chữ bạn gõ</span><span class="en" lang="en">What you type</span></li>
+<li><span class="vi" lang="vi">Nội dung của bất kỳ ô nào, kể cả mật khẩu</span><span class="en" lang="en">The contents of any field, passwords included</span></li>
+<li><span class="vi" lang="vi">Lịch sử duyệt web</span><span class="en" lang="en">Your browsing history</span></li>
+</ul></div>
+</div>
+<p class="vi" lang="vi">Tất cả nằm trong bộ nhớ của Chrome trên máy bạn, không đồng bộ đi đâu. Gỡ tiện ích là mất hết.</p>
+<p class="en" lang="en">All of it stays in Chrome’s local storage on your device and is not synced. Removing the extension deletes it.</p>
+</div>
+<img class="vi" src="./extension.jpg" alt="Bảng nhỏ của tiện ích, nơi có các lựa chọn được lưu" width="760" height="1184" loading="lazy"><img class="en" src="./extension.en.jpg" alt="The extension’s panel, where the saved choices are" width="760" height="1184" loading="lazy">
+</section>
 
-<h2>Sharing</h2>
-<p>The extension does not send, sell or share any data with anyone. Copy settings only puts your choices on the clipboard or in a file on your device when you click it, without any site names or typing stats. All sounds ship inside the extension, so it needs no network connection.</p>
-<p>The use of information received from Chrome APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+<section>
+<h2><span class="vi" lang="vi">Tiện ích có gửi dữ liệu cho ai không?</span><span class="en" lang="en">Does the extension share data with anyone?</span></h2>
+<p class="vi" lang="vi"><b>Không.</b> Tiện ích không gửi, bán hay chia sẻ dữ liệu nào cho ai. Mục Chép cài đặt chỉ đưa lựa chọn của bạn vào bộ nhớ tạm hoặc một tệp trên máy khi bạn bấm, không kèm tên trang nào và không kèm nhịp gõ.</p>
+<p class="en" lang="en"><b>No.</b> The extension does not send, sell or share any data with anyone. Copy settings only puts your choices on the clipboard or in a file on your device when you click it, without any site names or typing stats.</p>
+<p class="vi" lang="vi">Việc dùng thông tin nhận được từ các API của Chrome tuân theo <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq">Chính sách dữ liệu người dùng của Chrome Web Store</a>, gồm cả yêu cầu Sử dụng có giới hạn (Limited Use).</p>
+<p class="en" lang="en">The use of information received from Chrome APIs adheres to the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
+</section>
 
-<h2>The 3D keyboard website</h2>
-<p>The site remembers your choices in your browser and does not send your keystrokes anywhere. When you press Record, it records only the 3D keyboard and the key sounds, without your camera or microphone, and the clip stays on your device. It is hosted on Vercel; like any web host, Vercel may log visitors' IP addresses, as described in <a href="https://vercel.com/legal/privacy-notice">Vercel's privacy notice</a>. The old address on GitHub Pages only forwards you here.</p>
-<p>The site uses Google Analytics to see how many people visit and what kind of device they use. Google sets cookies in your browser and receives the page address, the page you came from, links you click, your device type, browser and language, and your IP address to estimate your region. Your keystrokes and what you type are not sent to Google. Read <a href="https://policies.google.com/technologies/partner-sites">how Google uses this data</a>, or block it with the <a href="https://tools.google.com/dlpage/gaoptout">Google Analytics opt-out add-on</a>.</p>
-<p>The site also uses Vercel Web Analytics to count visits. It uses no third-party cookies. It records the page address, the page you came from, your region, device type and browser; to tell whether visits come from the same person, it uses a code computed from the incoming request and discards it after 24 hours. Your keystrokes and what you type are not sent to Vercel. Read <a href="https://vercel.com/docs/analytics/privacy-policy">how Vercel handles this data</a>.</p>
-<p>The Clacky Keys extension and this privacy page use neither of these tools.</p>
+<section>
+<h2><span class="vi" lang="vi">Còn trang web bàn phím 3D?</span><span class="en" lang="en">What about the 3D keyboard website?</span></h2>
+<div class="site"><img src="./keyboard.jpg" alt="" width="780" height="1040" loading="lazy"><div>
+<p class="vi" lang="vi">Trang nhớ lựa chọn và kỷ lục gõ thử của bạn ngay trong trình duyệt, và không gửi đi phím bạn gõ.</p>
+<p class="en" lang="en">The site remembers your choices and typing test records in your browser, and does not send your keystrokes anywhere.</p>
+<p class="vi" lang="vi">Nút Quay chỉ quay hình bàn phím 3D và tiếng phím, không dùng camera hay micro. Đoạn phim nằm trên máy bạn.</p>
+<p class="en" lang="en">The Record button captures only the 3D keyboard and the key sounds, without your camera or microphone. The clip stays on your device.</p>
+<p class="vi" lang="vi">Khác với tiện ích, trang web có đếm lượt xem bằng hai công cụ dưới đây, để biết có bao nhiêu người ghé và họ dùng loại máy nào.</p>
+<p class="en" lang="en">Unlike the extension, the website counts visits with the two tools below, to see how many people come and what kind of device they use.</p>
+</div></div>
+<div class="scroll"><table>
+<thead><tr><td></td><th scope="col" translate="no">Google Analytics</th><th scope="col" translate="no">Vercel Web Analytics</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="vi" lang="vi">Nhận những gì</span><span class="en" lang="en">What it receives</span></th><td data-tool="Google Analytics"><span class="vi" lang="vi">Địa chỉ trang, trang bạn vừa từ đó tới, đường link bạn bấm, loại máy, trình duyệt, ngôn ngữ, và địa chỉ IP để đoán khu vực</span><span class="en" lang="en">Page address, the page you came from, links you click, device type, browser, language, and your IP address to estimate your region</span></td><td data-tool="Vercel Web Analytics"><span class="vi" lang="vi">Địa chỉ trang, trang bạn vừa từ đó tới, khu vực, loại máy, trình duyệt</span><span class="en" lang="en">Page address, the page you came from, region, device type, browser</span></td></tr>
+<tr><th scope="row">Cookie</th><td data-tool="Google Analytics"><span class="vi" lang="vi">Có đặt cookie trong trình duyệt của bạn</span><span class="en" lang="en">Sets cookies in your browser</span></td><td data-tool="Vercel Web Analytics"><span class="vi" lang="vi">Không dùng cookie của bên thứ ba. Nhận ra lượt xem bằng một mã tính từ yêu cầu gửi tới, bỏ sau 24 giờ</span><span class="en" lang="en">No third-party cookies. Tells visits apart with a code computed from the request, discarded after 24 hours</span></td></tr>
+<tr><th scope="row"><span class="vi" lang="vi">Phím và chữ bạn gõ</span><span class="en" lang="en">Keys and text you type</span></th><td data-tool="Google Analytics"><span class="vi" lang="vi">Không gửi</span><span class="en" lang="en">Not sent</span></td><td data-tool="Vercel Web Analytics"><span class="vi" lang="vi">Không gửi</span><span class="en" lang="en">Not sent</span></td></tr>
+<tr><th scope="row"><span class="vi" lang="vi">Tìm hiểu thêm</span><span class="en" lang="en">Learn more</span></th><td data-tool="Google Analytics"><span class="vi" lang="vi"><a href="https://policies.google.com/technologies/partner-sites">Cách Google dùng dữ liệu</a>, <a href="https://tools.google.com/dlpage/gaoptout">tiện ích để chặn</a></span><span class="en" lang="en"><a href="https://policies.google.com/technologies/partner-sites">How Google uses data</a>, <a href="https://tools.google.com/dlpage/gaoptout">opt-out add-on</a></span></td><td data-tool="Vercel Web Analytics"><span class="vi" lang="vi"><a href="https://vercel.com/docs/analytics/privacy-policy">Cách Vercel xử lý dữ liệu</a></span><span class="en" lang="en"><a href="https://vercel.com/docs/analytics/privacy-policy">How Vercel handles data</a></span></td></tr>
+</tbody></table></div>
+<p class="vi" lang="vi">Trang đặt trên Vercel. Như mọi nơi đặt trang web, Vercel có thể ghi lại địa chỉ IP của người truy cập, theo <a href="https://vercel.com/legal/privacy-notice">chính sách của họ</a>. Riêng trang quyền riêng tư này không gắn hai công cụ đếm ở trên.</p>
+<p class="en" lang="en">The site is hosted on Vercel. Like any web host, Vercel may log visitors’ IP addresses, as described in <a href="https://vercel.com/legal/privacy-notice">its privacy notice</a>. This privacy page itself uses neither of the two tools above.</p>
+</section>
 
-<h2>Sound credits</h2>
-<p>Most sounds are recordings of real keyboards, trimmed and leveled. MX Red, MX Blue ABS, Crystal Purple and Topre Purple: Keyboard sounds from <a href="https://mechvibes.com">Mechvibes</a>, © Hai Nguyen, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Leobog Reaper, NuPhy Raspberry and Silent Pink: <a href="https://buttons.joshwcomeau.com">Josh Comeau</a>, MIT. ThinkPad X220, Gateron Black, Razer Yellow, Alps Orange and Box Jade were given to everyone (CC0) by Freesound members <a href="https://freesound.org/s/401801/">FlashTrauma</a>, <a href="https://freesound.org/s/643559/">el_boss</a>, <a href="https://freesound.org/s/878280/">loganzsound</a> and <a href="https://freesound.org/s/680714/">robni7</a>. Other CC0 recordings on Freesound include Rainy 75 (<a href="https://freesound.org/s/815614/">Techrul</a>), Keychron (<a href="https://freesound.org/s/721247/">uncouthtangents</a>), Gateron Red (<a href="https://freesound.org/s/583085/">IRF1010N</a>), HHKB Topre 45g (<a href="https://freesound.org/s/546033/">grcekh</a>), WhiteFox Hako Violet (<a href="https://freesound.org/s/546167/">grcekh</a>), and Keychron K10 in the extension (<a href="https://freesound.org/s/789628/">Sadiquecat</a>). The other switches were recorded by Thomas Lai for <a href="https://github.com/tplai/kbsim">kbsim</a>, MIT; some sounds are blended from those recordings. Bubble, Raindrop, Marimba, Kalimba are made in code. See the <a href="./licenses/sounds.txt">recording licenses</a>.</p>
+<section>
+<h2><span class="vi" lang="vi">Tiếng phím lấy từ đâu?</span><span class="en" lang="en">Where do the sounds come from?</span></h2>
+<p class="vi" lang="vi">Phần lớn là bản thu từ bàn phím thật, đã cắt và cân độ to. Chi tiết ở <a href="./licenses/sounds.txt">giấy phép các bản thu</a>.</p>
+<p class="en" lang="en">Most are recordings of real keyboards, trimmed and leveled. See the <a href="./licenses/sounds.txt">recording licenses</a> for details.</p>
+<dl>
+<div><dt>Mechvibes</dt><dd>MX Red, MX Blue ABS, Crystal Purple, Topre Purple. Keyboard sounds from <a href="https://mechvibes.com">Mechvibes</a>, © Hai Nguyen, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></dd></div>
+<div><dt>Josh Comeau</dt><dd>Leobog Reaper, NuPhy Raspberry, Silent Pink. <a href="https://buttons.joshwcomeau.com">button-sounds</a>, MIT</dd></div>
+<div><dt>Freesound (CC0)</dt><dd><span class="vi" lang="vi">ThinkPad X220 (<a href="https://freesound.org/s/401801/">FlashTrauma</a>), Gateron Black (<a href="https://freesound.org/s/643559/">el_boss</a>), Box Jade (<a href="https://freesound.org/s/643558/">el_boss</a>), Razer Yellow (<a href="https://freesound.org/s/878280/">loganzsound</a>), Alps Orange (<a href="https://freesound.org/s/680714/">robni7</a>), Rainy 75 (<a href="https://freesound.org/s/815614/">Techrul</a>), Keychron (<a href="https://freesound.org/s/721247/">uncouthtangents</a>), Gateron Red (<a href="https://freesound.org/s/583085/">IRF1010N</a>), HHKB Topre 45g (<a href="https://freesound.org/s/546033/">grcekh</a>), WhiteFox Hako Violet (<a href="https://freesound.org/s/546167/">grcekh</a>), Keychron K10 trong tiện ích (<a href="https://freesound.org/s/789628/">Sadiquecat</a>)</span><span class="en" lang="en">ThinkPad X220 (<a href="https://freesound.org/s/401801/">FlashTrauma</a>), Gateron Black (<a href="https://freesound.org/s/643559/">el_boss</a>), Box Jade (<a href="https://freesound.org/s/643558/">el_boss</a>), Razer Yellow (<a href="https://freesound.org/s/878280/">loganzsound</a>), Alps Orange (<a href="https://freesound.org/s/680714/">robni7</a>), Rainy 75 (<a href="https://freesound.org/s/815614/">Techrul</a>), Keychron (<a href="https://freesound.org/s/721247/">uncouthtangents</a>), Gateron Red (<a href="https://freesound.org/s/583085/">IRF1010N</a>), HHKB Topre 45g (<a href="https://freesound.org/s/546033/">grcekh</a>), WhiteFox Hako Violet (<a href="https://freesound.org/s/546167/">grcekh</a>), Keychron K10 in the extension (<a href="https://freesound.org/s/789628/">Sadiquecat</a>)</span></dd></div>
+<div><dt>Thomas Lai</dt><dd><span class="vi" lang="vi">Các switch còn lại, thu cho <a href="https://github.com/tplai/kbsim">kbsim</a>, MIT. Vài tiếng êm được pha từ các bản thu này.</span><span class="en" lang="en">The other switches, recorded for <a href="https://github.com/tplai/kbsim">kbsim</a>, MIT. A few of the soft sounds are blended from these recordings.</span></dd></div>
+<div><dt><span class="vi" lang="vi">Tạo bằng code</span><span class="en" lang="en">Made in code</span></dt><dd>Bubble, Raindrop, Marimba, Kalimba</dd></div>
+</dl>
+</section>
 
-<h2>Changes and questions</h2>
-<p>If the way data is handled changes, this page will be updated before the new version is released. Please send questions through the <a href="https://github.com/minhquan-pro/clacky-keys/issues">GitHub issues page</a>.</p>
-<p class="date">Last updated December 27, 2026</p>
+<section>
+<h2><span class="vi" lang="vi">Khi có thay đổi, hoặc bạn muốn hỏi</span><span class="en" lang="en">Changes and questions</span></h2>
+<p class="vi" lang="vi">Nếu cách xử lý dữ liệu thay đổi, trang này sẽ được sửa trước khi bản mới phát hành. Câu hỏi xin gửi ở <a href="https://github.com/minhquan-pro/clacky-keys/issues">trang góp ý trên GitHub</a>.</p>
+<p class="en" lang="en">If the way data is handled changes, this page will be updated before the new version is released. Please send questions through the <a href="https://github.com/minhquan-pro/clacky-keys/issues">GitHub issues page</a>.</p>
+<p class="vi date" lang="vi">Cập nhật ngày 28 tháng 12, 2026</p>
+<p class="en date" lang="en">Last updated December 28, 2026</p>
 </section>
 </main>
 </body>
