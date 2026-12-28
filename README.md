@@ -3,19 +3,19 @@
 <p align="center">Clacky Keys phát tiếng switch theo từng phím bạn gõ, trên trang web có bàn phím 3D và ở mọi trang khác qua tiện ích Chrome.</p>
 
 <p align="center">
-  <strong><a href="https://minhquan-pro.github.io/clacky-keys/">Gõ thử ngay</a></strong> ·
+  <strong><a href="https://clacky-keys.vercel.app/">Gõ thử ngay</a></strong> ·
   <strong><a href="#cài-tiện-ích-chrome">Cài tiện ích</a></strong>
 </p>
 
 <p align="center">
-  <a href="https://minhquan-pro.github.io/clacky-keys/"><img src="./images/moss.jpg" alt="Bàn phím cơ 3D vỏ xanh rêu trên bàn gỗ có nắng, phía sau là màn hình có bài gõ thử" width="760"></a>
+  <a href="https://clacky-keys.vercel.app/"><img src="./images/moss.jpg" alt="Bàn phím cơ 3D vỏ xanh rêu trên bàn gỗ có nắng, phía sau là màn hình có bài gõ thử" width="760"></a>
 </p>
 
 <p align="center"><sub><strong>Tiếng Việt</strong> · <a href="./README.en.md">English</a></sub></p>
 
 ## Bắt đầu nhanh
 
-Mở [trang web](https://minhquan-pro.github.io/clacky-keys/) trên máy tính rồi gõ một phím bất kỳ. Không cần cài gì, không cần tài khoản.
+Mở [trang web](https://clacky-keys.vercel.app/) trên máy tính rồi gõ một phím bất kỳ. Không cần cài gì, không cần tài khoản.
 
 ## Xem video
 
@@ -108,7 +108,7 @@ Bản trên cửa hàng có đủ mọi thứ kể ở trên. Ai cài từ trư�
 <details>
 <summary>Cài tay, không qua cửa hàng</summary>
 
-1. [Tải clacky-keys.zip](https://minhquan-pro.github.io/clacky-keys/clacky-keys.zip) rồi giải nén. Giữ lại thư mục này, xóa đi là mất tiện ích.
+1. [Tải clacky-keys.zip](https://clacky-keys.vercel.app/clacky-keys.zip) rồi giải nén. Giữ lại thư mục này, xóa đi là mất tiện ích.
 2. Mở `chrome://extensions`, bật **Developer mode** (Chế độ dành cho nhà phát triển).
 3. Bấm **Load unpacked** (Tải tiện ích đã giải nén), chọn thư mục `clacky-keys`.
 4. Tắt bản từ cửa hàng nếu đã cài, để mỗi phím chỉ kêu một lần.

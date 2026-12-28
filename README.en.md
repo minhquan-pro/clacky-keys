@@ -3,19 +3,19 @@
 <p align="center">Clacky Keys plays a switch sound for every key you press, on a web page with a 3D keyboard and on every other site through a Chrome extension.</p>
 
 <p align="center">
-  <strong><a href="https://minhquan-pro.github.io/clacky-keys/">Try it now</a></strong> ·
+  <strong><a href="https://clacky-keys.vercel.app/">Try it now</a></strong> ·
   <strong><a href="#install-the-chrome-extension">Install the extension</a></strong>
 </p>
 
 <p align="center">
-  <a href="https://minhquan-pro.github.io/clacky-keys/"><img src="./images/moss.en.jpg" alt="A moss green 3D mechanical keyboard on a sunny wooden desk, with a typing test on the screen behind it" width="760"></a>
+  <a href="https://clacky-keys.vercel.app/"><img src="./images/moss.en.jpg" alt="A moss green 3D mechanical keyboard on a sunny wooden desk, with a typing test on the screen behind it" width="760"></a>
 </p>
 
 <p align="center"><sub><a href="./README.md">Tiếng Việt</a> · <strong>English</strong></sub></p>
 
 ## Quick start
 
-Open [the page](https://minhquan-pro.github.io/clacky-keys/) on a computer and press any key. There is nothing to install and no account.
+Open [the page](https://clacky-keys.vercel.app/) on a computer and press any key. There is nothing to install and no account.
 
 ## Watch the video
 
@@ -108,7 +108,7 @@ The store version has everything described above. If you already have it, Chrome
 <details>
 <summary>Install by hand, without the store</summary>
 
-1. [Download clacky-keys.zip](https://minhquan-pro.github.io/clacky-keys/clacky-keys.zip) and unzip it. Keep the folder: deleting it removes the extension.
+1. [Download clacky-keys.zip](https://clacky-keys.vercel.app/clacky-keys.zip) and unzip it. Keep the folder: deleting it removes the extension.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and choose the `clacky-keys` folder.
 4. Turn off the store version if you have it, so each key sounds only once.
