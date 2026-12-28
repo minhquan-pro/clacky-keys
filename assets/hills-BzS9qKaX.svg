@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" preserveAspectRatio="xMaxYMax slice">
+<path fill="#bfe6fa" d="M0 0h880v470H0z"/>
+<circle cx="786" cy="92" r="226" fill="#d3e8dc"/><circle cx="786" cy="92" r="170" fill="#ffdf94"/>
+<g fill="#fff"><g transform="translate(404 26)"><circle cx="18" cy="20" r="14"/><circle cx="38" cy="13" r="18"/><circle cx="58" cy="21" r="13"/><rect x="6" y="18" width="64" height="16" rx="8"/></g></g>
+<path fill="#a9dc9a" d="M0 420Q150 372 330 402T640 330Q770 296 880 336V470H0z"/><path fill="#7cc576" d="M0 448Q210 412 420 436T880 392V470H0z"/>
+<g fill="#ff9fb4"><circle cx="457" cy="453" r="4"/><circle cx="467" cy="453" r="4"/><circle cx="462" cy="448" r="4"/><circle cx="462" cy="458" r="4"/><circle cx="462" cy="453" r="3.200" fill="#f2a22d"/></g><g fill="#fff"><circle cx="515" cy="455" r="4"/><circle cx="525" cy="455" r="4"/><circle cx="520" cy="450" r="4"/><circle cx="520" cy="460" r="4"/><circle cx="520" cy="455" r="3.200" fill="#f2a22d"/></g><g fill="#ffd25e"><circle cx="847" cy="420" r="4"/><circle cx="857" cy="420" r="4"/><circle cx="852" cy="415" r="4"/><circle cx="852" cy="425" r="4"/><circle cx="852" cy="420" r="3.200" fill="#f2a22d"/></g>
+</svg>
