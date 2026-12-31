@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://clacky-keys.vercel.app/"><img src="./images/moss.jpg" alt="Bàn phím cơ 3D vỏ xanh rêu trên bàn gỗ có nắng, phía sau là màn hình có bài gõ thử" width="760"></a>
+  <a href="https://clacky-keys.vercel.app/"><img src="./images/moss.jpg" alt="Bàn phím cơ 3D vỏ xanh rêu trên bàn gỗ có nắng, bên cạnh có chuột và lót chuột, phía sau là màn hình có bài gõ thử" width="760"></a>
 </p>
 
 <p align="center"><sub><strong>Tiếng Việt</strong> · <a href="./README.en.md">English</a></sub></p>

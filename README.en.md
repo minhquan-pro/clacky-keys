@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://clacky-keys.vercel.app/"><img src="./images/moss.en.jpg" alt="A moss green 3D mechanical keyboard on a sunny wooden desk, with a typing test on the screen behind it" width="760"></a>
+  <a href="https://clacky-keys.vercel.app/"><img src="./images/moss.en.jpg" alt="A moss green 3D mechanical keyboard on a sunny wooden desk, with a mouse and mouse pad beside it and a typing test on the screen behind" width="760"></a>
 </p>
 
 <p align="center"><sub><a href="./README.md">Tiếng Việt</a> · <strong>English</strong></sub></p>
