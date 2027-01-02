@@ -21,20 +21,30 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Clacky Keys: gõ phím nghe tiếng bàn phím cơ</title>
 <meta name="description" content="Gõ trên bàn phím của bạn, nghe ra tiếng phím cơ. Bàn phím 3D lún theo từng phím.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Clacky Keys">
+<meta property="og:title" content="Clacky Keys: gõ phím nghe tiếng phím cơ, chữ nở ra hiệu ứng">
+<meta property="og:description" content="Gõ thử trên bàn phím 3D. Tiện ích Chrome miễn phí mang tiếng phím và hiệu ứng ra mọi trang web.">
+<meta property="og:url" content="https://clacky-keys.vercel.app/">
+<meta property="og:image" content="https://clacky-keys.vercel.app/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bàn phím cơ 3D và các hiệu ứng khi gõ của Clacky Keys">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='4 2 56 60'%3E%3Crect x='7' y='12' width='50' height='48' rx='13' fill='%23dba21f'/%3E%3Crect x='7' y='5' width='50' height='46' rx='13' fill='%23ffcf4a'/%3E%3Crect x='13' y='8' width='38' height='35' rx='10' fill='%23ffdc78'/%3E%3Ccircle cx='24' cy='24' r='3.6' fill='%232f3a26'/%3E%3Ccircle cx='40' cy='24' r='3.6' fill='%232f3a26'/%3E%3Cpath d='M25 31q7 7 14 0' fill='none' stroke='%232f3a26' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-DFRVSO2_.js"></script>
+  <script type="module" crossorigin src="./assets/index-DMEHtaQv.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-DVGy2Y_0.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-DdDvbuR9.css">
-  <link rel="preload" as="fetch" href="./assets/desktop-z0pfRF3e.js" crossorigin="" media="not all and (pointer: coarse) and (max-width: 820px)">
+  <link rel="stylesheet" crossorigin href="./assets/index-VGlozQ-z.css">
+  <link rel="preload" as="fetch" href="./assets/desktop-DNdb4TWw.js" crossorigin="" media="not all and (pointer: coarse) and (max-width: 820px)">
   <link rel="preload" as="fetch" href="./assets/three-Qvkm86RA.js" crossorigin="" media="not all and (pointer: coarse) and (max-width: 820px)">
-  <meta name="desktop" content="./assets/desktop-z0pfRF3e.js" data-size="234161">
+  <meta name="desktop" content="./assets/desktop-DNdb4TWw.js" data-size="238126">
   <meta name="desktop" content="./assets/three-Qvkm86RA.js" data-size="551886">
 </head>
 <body>
 <main id="stage">
   <canvas id="view" role="img" data-label="view"></canvas>
   <img id="photo" alt="" width="780" height="1040" loading="lazy" src="./keyboard.jpg">
-  <header><b translate="no">Clacky Keys</b><nav><button id="extension" class="over" popovertarget="install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4.500a2 2 0 0 1 4 0V6h4v4h1.500a2 2 0 0 1 0 4H18v5H6v-5h1.500a2 2 0 0 0 0-4H6V6h4z"/></svg><span data-t="install"></span></button><button id="language" class="over"></button></nav></header>
+  <header><b translate="no">Clacky Keys</b><nav><button id="extension" popovertarget="install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4.500a2 2 0 0 1 4 0V6h4v4h1.500a2 2 0 0 1 0 4H18v5H6v-5h1.500a2 2 0 0 0 0-4H6V6h4z"/></svg><span data-t="install"></span></button><button id="language" class="over"></button></nav></header>
   <h1 id="hello" data-t="hello">Gõ phím bất kỳ, nghe ra tiếng phím cơ</h1>
   <div id="trial" class="hidden" hidden role="group" data-label="trial">
     <input id="typed" type="text" data-label="trialInput" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done">
@@ -65,6 +75,10 @@
   <p id="orbitHint" role="status" hidden data-t="orbitHint"></p>
   <div id="take" hidden><b id="takeCount" aria-hidden="true"></b><span id="takeText" role="status"></span></div>
   <div id="load" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-label="loading"><div id="kit" aria-hidden="true"></div><p><span id="loadText"></span><b id="percent" aria-hidden="true">0%</b></p></div>
+  <aside id="teaser" data-label="teaserTitle" hidden>
+    <button id="teaserOpen" popovertarget="install"><video id="teaserFilm" muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video><span class="tag"><span class="now"></span><small class="soon" data-t="soon" hidden></small></span><span><b data-t="teaserTitle"></b><small data-t="teaserMore"></small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+    <button id="teaserClose" class="close" data-label="teaserClose"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </aside>
   <div id="full" aria-hidden="true" hidden><canvas id="fullPage"></canvas></div>
 </main>
 <section id="bar" data-label="controls">
@@ -104,7 +118,10 @@
     <p class="promise"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.500"/><path d="M8.500 11V8a3.500 3.500 0 0 1 7 0v3"/></svg><span data-t="installNote"></span></p>
     <p class="small"><a href="./privacy.html" data-t="about"></a></p>
   </div>
-  <img id="panelPicture" src="./extension.jpg" data-alt="installPicture" alt="" width="760" height="1186" loading="lazy">
+  <div id="showcase">
+    <div id="screen"><video id="showFilm" muted playsinline preload="none" data-label="showFilm"></video><span class="tag"><span class="now"></span><small class="soon" data-t="soon" hidden></small></span></div>
+    <div id="shows" role="radiogroup" data-label="shows"><p data-t="showHow"></p></div>
+  </div>
 </div>
 </body>
 </html>
